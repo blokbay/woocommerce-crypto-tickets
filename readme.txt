@@ -1,0 +1,160 @@
+=== Blokbay Crypto Tickets for WooCommerce – Sell Event Tickets with USDT, USDC ===
+Contributors: blokbay
+Tags: crypto event tickets, sell tickets with crypto, usdt, usdc, split payments
+Requires at least: 6.6
+Tested up to: 7.1
+Requires PHP: 7.4
+Requires Plugins: woocommerce
+Stable tag: 1.0.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+Sell event tickets with crypto (USDT, USDC) and split each sale between organizer, venue and partners, straight to their wallets. 1% fee.
+
+== Description ==
+
+Blokbay Crypto Tickets lets you sell event tickets with crypto on WordPress and WooCommerce, and splits the revenue of every ticket between the organizer, the venue and up to 6 partners at the moment of payment. Each share goes straight to its own wallet in the same blockchain transaction: nobody waits for a payout, and nobody has to transfer money to the others after the event.
+
+It works with the ticket products of the most used ticketing plugins built on WooCommerce, and with any WooCommerce product used as a ticket:
+
+* Event Tickets Plus (The Events Calendar) with WooCommerce tickets: set the shares once on the event.
+* FooEvents for WooCommerce.
+* Tickera with its bridge for WooCommerce: set the shares on the event.
+* Event Tickets Manager for WooCommerce.
+* Event Tickets with Ticket Scanner.
+* Any simple or variable WooCommerce product.
+
+= Instant revenue split for events =
+
+* For each event or ticket: the organizer and up to 6 partners (venue, co-organizer, promoter, artist, charity), each with a wallet and a percentage. Up to 7 wallets per payment, the organizer included.
+* The organizer receives what the partners leave, so the shares always add up to 100%.
+* Every wallet receives its share minus the same 1%: the fee is shared in proportion, nobody pays it for the others.
+* Parts are calculated in cents and always add up exactly to the order total. Shipping, fees and products without shares go to your main wallet.
+* Carts with tickets of different events are split correctly: the same wallet in two events receives one part.
+* A summary page per event (WooCommerce > Crypto tickets): tickets sold, revenue and the share of each wallet, paid on payment or still to pay.
+
+= Funds go directly to the wallets =
+
+Blokbay never holds the money. A public smart contract with no owner pays every share in the same transaction in which the buyer pays. There is no balance on our side, so there are no funds to be held, frozen or released later.
+
+= Simple pricing =
+
+* 1% of each payment, withheld automatically.
+* No monthly fee, no setup fee, no fixed cost per ticket.
+
+= Start right away =
+
+Open your Blokbay account with your email, add your wallet, create your keys and paste them in WooCommerce. No paperwork and no documents to send. Partners only need a wallet address: they do not need an account.
+
+= Without partners, or before the split is active =
+
+The plugin also works as a normal crypto checkout for tickets: events without partners are paid in full to the wallet of your Blokbay account, with all the coins enabled there (USDT, USDC, ETH, BTC, SOL). Automatic split is enabled per Blokbay account: until it is active on yours, the settings page and the share boxes say so clearly, orders are paid in full to the wallet of your Blokbay account and each order lists the parts you have to pay yourself. You can also choose to hide the method for orders that cannot be split.
+
+= Features =
+
+* Classic checkout and the Cart and Checkout blocks.
+* Compatible with High-Performance Order Storage (HPOS).
+* Every wallet is checked when you save it (format and EIP-55 checksum), so a typing error cannot send a share to the wrong address.
+* Signed webhooks (HMAC SHA-256 with a 5 minute tolerance), checked in constant time. Before an order is marked as paid the plugin checks the amount, the currency and every wallet with its amount.
+* If the webhook is late, the order received page asks the Blokbay API for the payment status.
+* Idempotent payment creation: a repeated checkout for the same order reuses the same payment.
+
+= Requirements =
+
+* Store currency: USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD or AED. The buyer pays in crypto at the current exchange rate.
+* A Blokbay account (free) with an EVM wallet. Partners need an EVM wallet that can receive USDC and USDT.
+* Split payments start from the equivalent of 10 USD per order, with at least 1 USD per share.
+
+You remain the seller: the organizer and the partners are responsible for their events, their tickets and their obligations towards the buyers, including taxes and invoices.
+
+== External services ==
+
+This plugin connects to the Blokbay payments service (https://blokbay.com), which is needed to create and confirm crypto payments. Nothing is sent until a buyer chooses this payment method at checkout.
+
+What is sent and when:
+
+* When the buyer places an order with this method, the plugin sends to `https://blokbay.com/api/v1/payments`, with your secret key: the order total in the store currency, the currency, the order number, a description ("Tickets, order 123"), the billing email of the buyer, the address of the order received page and the address of the cancel page (both contain the order key), and an `Idempotency-Key` header built from the order id, the order key and the amount. When the order is split, it also sends the wallet address, the name you typed and the amount of each share. The buyer is then redirected to the Blokbay payment page.
+* When the buyer returns to the order received page and the order is not yet paid, the plugin asks `https://blokbay.com/api/v1/payments/<payment id>` for the payment status (no buyer data is sent).
+* Blokbay sends signed webhook requests to your site (`https://your-site/?wc-api=blokbay_tickets`) when a payment is paid or expires. The plugin only reads them.
+
+No data is sent to any other service, and the plugin does not collect usage statistics.
+
+* Terms of service: https://blokbay.com/terms
+* Privacy policy: https://blokbay.com/privacy
+* API documentation: https://blokbay.com/docs/api
+
+== Installation ==
+
+1. Install the plugin from Plugins > Add New, or upload the zip in Plugins > Add New > Upload plugin, then activate it. WooCommerce must be active.
+2. Open your Blokbay dashboard at https://blokbay.com/dashboard/gateway ("Payments on your site"): add your wallet, create the secret key (shown only once) and copy the public key and the webhook signing secret.
+3. In WooCommerce > Settings > Payments > Crypto tickets (Blokbay): paste the keys, set the main wallet (best the same EVM wallet as in your Blokbay account) and enable the method.
+4. In the Blokbay dashboard set the webhook URL shown under the "Webhook signing secret" field and press "Send a test event".
+5. Open a ticket product (tab "Crypto ticket split") or an event of The Events Calendar or Tickera (box "Crypto ticket split") and add the partners with their wallets and shares.
+6. Place a small real order. There is no test mode with fake money.
+
+== Frequently Asked Questions ==
+
+= How do I split ticket revenue between the organizer and the venue? =
+
+Open the ticket product, or the event, and add the venue as a partner with its wallet and its percentage (for example 30%). The organizer receives the rest (70%). At the moment of payment the venue receives 30% of the ticket price and the organizer 70%, both minus 1%.
+
+= Does Blokbay hold the money? =
+
+No. The buyer pays a public smart contract that has no owner and no withdrawal function, and in the same transaction it pays every share to its wallet. Blokbay only receives its 1% fee.
+
+= How much does it cost? =
+
+1% of each payment, withheld automatically and shared in proportion between all the wallets. There is no monthly fee and no fixed cost.
+
+= Which coins can buyers use? =
+
+Split payments are made in stablecoins (USDC and, where available, USDT) on the EVM networks offered on the payment page. Orders without partners can be paid with every coin enabled on your Blokbay account: USDT, USDC, ETH, BTC and SOL.
+
+= Do partners need a Blokbay account? =
+
+No. They only need an EVM wallet address (the same address receives on Ethereum, Polygon, BNB Chain, Base and Arbitrum). Only the organizer that runs the WordPress site has a Blokbay account.
+
+= How many partners can an event have? =
+
+Up to 6 besides the organizer, so up to 7 wallets per payment, which is the limit of the public contract. A cart with tickets of several events can reach at most 7 different wallets in total; above that the order follows the choice you made in the settings.
+
+= What if an order cannot be split? =
+
+For example: an order below 10 USD, a share below 1 USD, more than 7 wallets, or the split not yet active on your account. By default the order is paid in full to the wallet of your Blokbay account and the order lists the parts you have to pay yourself; the summary page shows them as "to pay yourself". In the settings you can instead hide the method for those orders.
+
+= Which ticketing plugin should I use? =
+
+Any plugin that sells tickets as WooCommerce products works: Event Tickets Plus, FooEvents, Tickera with its WooCommerce bridge, Event Tickets Manager for WooCommerce, Event Tickets with Ticket Scanner, or plain WooCommerce products. Tickets, QR codes and check-in stay with your ticketing plugin; this plugin handles the crypto payment and the split.
+
+= Can a buyer reverse a payment? =
+
+No. A confirmed blockchain transfer cannot be charged back. If a ticket is refunded, each wallet that received a share refunds its own part, as agreed with the buyer.
+
+= Does it work with the checkout block and HPOS? =
+
+Yes. The plugin supports the classic checkout, the Cart and Checkout blocks and High-Performance Order Storage.
+
+= Can I use it together with the Blokbay crypto payment gateway? =
+
+Yes. The two plugins are independent and can be active together with the same Blokbay keys.
+
+= Where do I get support? =
+
+Use the support forum of this plugin or write to mail@blokbay.com.
+
+== Screenshots ==
+
+1. The "Crypto ticket split" tab of a ticket product: organizer, venue and partners with wallets and shares.
+2. The summary per event in WooCommerce > Crypto tickets.
+3. The shares of an order on the order screen.
+4. Plugin settings in WooCommerce > Settings > Payments.
+
+== Changelog ==
+
+= 1.0.0 =
+* First release: revenue split per event or ticket (organizer and up to 6 partners), summary per event, classic checkout and checkout block, HPOS, signed webhooks, status check on the order received page, translations in 15 languages.
+
+== Upgrade Notice ==
+
+= 1.0.0 =
+First release.

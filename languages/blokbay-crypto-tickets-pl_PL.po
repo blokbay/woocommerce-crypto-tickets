@@ -1,0 +1,466 @@
+# Copyright (C) 2026 Blokbay
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Blokbay Crypto Tickets for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blokbay-crypto-tickets\n"
+"Last-Translator: Blokbay <mail@blokbay.com>\n"
+"Language-Team: Polski\n"
+"Language: pl_PL\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"X-Domain: blokbay-crypto-tickets\n"
+
+#. Plugin Name of the plugin
+#: blokbay-crypto-tickets.php
+msgid "Blokbay Crypto Tickets for WooCommerce – Sell Event Tickets with USDT, USDC"
+msgstr "Blokbay Crypto Tickets for WooCommerce – sprzedawaj bilety na wydarzenia za USDT, USDC"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: blokbay-crypto-tickets.php
+msgid "https://blokbay.com"
+msgstr "https://blokbay.com"
+
+#. Description of the plugin
+#: blokbay-crypto-tickets.php
+msgid "Sell event tickets with crypto (USDT, USDC) and split the revenue between the organizer, the venue and other partners at the moment of payment, straight to their wallets. Works with ticket products of Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce and any WooCommerce product. 1% per payment, no monthly fee."
+msgstr "Sprzedawaj bilety na wydarzenia za kryptowaluty (USDT, USDC) i dziel przychód między organizatora, miejsce wydarzenia i innych partnerów w chwili płatności, prosto na ich portfele. Działa z biletami Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce i z każdym produktem WooCommerce. 1% od płatności, bez opłaty miesięcznej."
+
+#. Author of the plugin
+#: blokbay-crypto-tickets.php
+msgid "Blokbay"
+msgstr "Blokbay"
+
+#: blokbay-crypto-tickets.php:112
+#: includes/class-blokbay-tickets-events.php:117
+#: includes/class-blokbay-tickets-events.php:149
+msgid "Crypto ticket split"
+msgstr "Podział przychodu z biletów w krypto"
+
+#: blokbay-crypto-tickets.php:128
+msgid "Split at the moment of payment:"
+msgstr "Podzielono w chwili płatności:"
+
+#. translators: %s: reason.
+#: blokbay-crypto-tickets.php:131
+#, php-format
+msgid "Not split automatically (%s): the payment went in full to the wallet of your Blokbay account. Pay these parts yourself:"
+msgstr "Nie podzielono automatycznie (%s): cała płatność trafiła na portfel Twojego konta Blokbay. Wypłać te części samodzielnie:"
+
+#: blokbay-crypto-tickets.php:133
+msgid "Paid in full to the wallet of your Blokbay account (no partners for these tickets)."
+msgstr "Zapłacono w całości na portfel Twojego konta Blokbay (brak partnerów dla tych biletów)."
+
+#: blokbay-crypto-tickets.php:138
+#: includes/class-blokbay-tickets-gateway.php:821
+msgid "the rest, minus the 1% fee"
+msgstr "reszta, po odjęciu opłaty 1%"
+
+#: blokbay-crypto-tickets.php:139
+#: includes/class-blokbay-tickets-events.php:192
+msgid "Recipient"
+msgstr "Odbiorca"
+
+#: blokbay-crypto-tickets.php:153
+msgid "Settings"
+msgstr "Ustawienia"
+
+#: blokbay-crypto-tickets.php:154
+msgid "Summary"
+msgstr "Podsumowanie"
+
+#: includes/class-blokbay-tickets-blocks.php:65
+#: includes/class-blokbay-tickets-gateway.php:37
+#: includes/class-blokbay-tickets-gateway.php:60
+msgid "Pay with crypto (USDT, USDC)"
+msgstr "Zapłać kryptowalutą (USDT, USDC)"
+
+#: includes/class-blokbay-tickets-blocks.php:66
+#: includes/class-blokbay-tickets-gateway.php:38
+#: includes/class-blokbay-tickets-gateway.php:65
+msgid "Pay from your wallet or an exchange."
+msgstr "Zapłać ze swojego portfela lub z giełdy."
+
+#. translators: %s: event title.
+#: includes/class-blokbay-tickets-events.php:136
+#, php-format
+msgid "This ticket uses the shares of the event \"%s\". Fill in the fields below only to give this ticket different shares."
+msgstr "Ten bilet używa udziałów wydarzenia „%s”. Wypełnij pola poniżej tylko wtedy, gdy chcesz nadać temu biletowi inne udziały."
+
+#: includes/class-blokbay-tickets-events.php:173
+msgid "These shares apply to every ticket of this event sold with WooCommerce, unless a ticket has its own shares."
+msgstr "Te udziały dotyczą każdego biletu tego wydarzenia sprzedanego przez WooCommerce, z wyjątkiem biletów z własnymi udziałami."
+
+#: includes/class-blokbay-tickets-events.php:191
+msgid "Each ticket sold is split at the moment of payment: every wallet receives its share straight away, minus the same 1% Blokbay fee. The organizer receives what the partners leave. Leave everything empty to receive the whole price in the main wallet."
+msgstr "Każdy sprzedany bilet jest dzielony w chwili płatności: każdy portfel od razu otrzymuje swój udział, pomniejszony o tę samą opłatę Blokbay w wysokości 1%. Organizator otrzymuje to, co zostaje po partnerach. Zostaw wszystko puste, aby otrzymywać całą cenę na portfel główny."
+
+#: includes/class-blokbay-tickets-events.php:192
+msgid "Name"
+msgstr "Nazwa"
+
+#: includes/class-blokbay-tickets-events.php:192
+msgid "Wallet (EVM, 0x...)"
+msgstr "Portfel (EVM, 0x...)"
+
+#: includes/class-blokbay-tickets-events.php:192
+msgid "Share (%)"
+msgstr "Udział (%)"
+
+#. translators: %d: partner number.
+#: includes/class-blokbay-tickets-events.php:193
+#: includes/class-blokbay-tickets-events.php:351
+msgid "Organizer"
+msgstr "Organizator"
+
+#: includes/class-blokbay-tickets-events.php:195
+msgid "Empty = main wallet of the store"
+msgstr "Puste = portfel główny sklepu"
+
+#. translators: %s: percentage left to the organizer.
+#: includes/class-blokbay-tickets-events.php:197
+#, php-format
+msgid "%s%% (the rest)"
+msgstr "%s%% (reszta)"
+
+#. translators: %d: partner number (1 to 6).
+#: includes/class-blokbay-tickets-events.php:201
+#, php-format
+msgid "Partner %d (venue, co-organizer, artist...)"
+msgstr "Partner %d (miejsce wydarzenia, współorganizator, artysta...)"
+
+#: includes/class-blokbay-tickets-events.php:207
+msgid "Up to 7 wallets per payment, the organizer included. Use USDC/USDT wallets on EVM networks (Ethereum, Polygon, BNB Chain, Base, Arbitrum): the same address receives on every network. Shares are percentages of the ticket price with at most 2 decimals; together they cannot exceed 100%."
+msgstr "Do 7 portfeli na płatność, wliczając organizatora. Używaj portfeli USDC/USDT w sieciach EVM (Ethereum, Polygon, BNB Chain, Base, Arbitrum): ten sam adres odbiera we wszystkich sieciach. Udziały to procent ceny biletu z maksymalnie 2 miejscami po przecinku; razem nie mogą przekroczyć 100%."
+
+#: includes/class-blokbay-tickets-events.php:215
+msgid "Automatic split is not active on your Blokbay account yet: orders are paid in full to the wallet of your Blokbay account and each order lists the parts you have to pay yourself. You can set the shares now; they are used as soon as the split is active."
+msgstr "Automatyczny podział nie jest jeszcze aktywny na Twoim koncie Blokbay: zamówienia są opłacane w całości na portfel Twojego konta Blokbay, a każde zamówienie wymienia części, które musisz wypłacić samodzielnie. Udziały możesz ustawić już teraz; zostaną użyte, gdy tylko podział będzie aktywny."
+
+#: includes/class-blokbay-tickets-events.php:320
+msgid "the wallet is missing."
+msgstr "brak portfela."
+
+#: includes/class-blokbay-tickets-events.php:322
+msgid "the wallet has a typing error (wrong checksum): copy it again from the wallet app."
+msgstr "w portfelu jest literówka (zła suma kontrolna): skopiuj go ponownie z aplikacji portfela."
+
+#: includes/class-blokbay-tickets-events.php:325
+msgid "this is not an EVM wallet address (0x followed by 40 characters)."
+msgstr "to nie jest adres portfela EVM (0x i 40 znaków)."
+
+#: includes/class-blokbay-tickets-events.php:327
+msgid "the same wallet appears twice."
+msgstr "ten sam portfel występuje dwa razy."
+
+#: includes/class-blokbay-tickets-events.php:329
+msgid "the share must be a percentage above 0 and below 100, with at most 2 decimals."
+msgstr "udział musi być procentem większym od 0 i mniejszym od 100, z maksymalnie 2 miejscami po przecinku."
+
+#: includes/class-blokbay-tickets-events.php:331
+msgid "the shares of the partners add up to more than 100%."
+msgstr "udziały partnerów razem przekraczają 100%."
+
+#: includes/class-blokbay-tickets-events.php:333
+msgid "at most 6 partners besides the organizer."
+msgstr "najwyżej 6 partnerów oprócz organizatora."
+
+#: includes/class-blokbay-tickets-events.php:335
+msgid "value not valid."
+msgstr "nieprawidłowa wartość."
+
+#: includes/class-blokbay-tickets-events.php:348
+msgid "Crypto ticket split: the shares were not saved."
+msgstr "Podział przychodu z biletów w krypto: udziały nie zostały zapisane."
+
+#. translators: %d: partner number.
+#: includes/class-blokbay-tickets-events.php:351
+#, php-format
+msgid "Partner %d"
+msgstr "Partner %d"
+
+#: includes/class-blokbay-tickets-events.php:353
+#: includes/class-blokbay-tickets-report.php:140
+msgid "Shares"
+msgstr "Udziały"
+
+#: includes/class-blokbay-tickets-gateway.php:30
+msgid "Crypto tickets (Blokbay)"
+msgstr "Bilety za krypto (Blokbay)"
+
+#: includes/class-blokbay-tickets-gateway.php:31
+msgid "Sell event tickets for crypto (USDT, USDC). At the moment of payment a public contract pays each share straight to the wallets of the organizer, the venue and the other partners. 1% per payment, no fixed costs, Blokbay never holds the money."
+msgstr "Sprzedawaj bilety na wydarzenia za kryptowaluty (USDT, USDC). W chwili płatności publiczny kontrakt wypłaca każdy udział prosto na portfele organizatora, miejsca wydarzenia i pozostałych partnerów. 1% od płatności, bez kosztów stałych, Blokbay nigdy nie przechowuje pieniędzy."
+
+#: includes/class-blokbay-tickets-gateway.php:52
+msgid "Enable"
+msgstr "Włącz"
+
+#: includes/class-blokbay-tickets-gateway.php:54
+msgid "Enable crypto ticket payments with Blokbay"
+msgstr "Włącz płatności za bilety kryptowalutami z Blokbay"
+
+#: includes/class-blokbay-tickets-gateway.php:58
+msgid "Title"
+msgstr "Tytuł"
+
+#: includes/class-blokbay-tickets-gateway.php:63
+msgid "Description"
+msgstr "Opis"
+
+#: includes/class-blokbay-tickets-gateway.php:68
+msgid "Secret key"
+msgstr "Klucz tajny"
+
+#: includes/class-blokbay-tickets-gateway.php:70
+msgid "sk_live_... from your Blokbay account, Payments on your site."
+msgstr "sk_live_... z Twojego konta Blokbay, Płatności na Twojej stronie."
+
+#: includes/class-blokbay-tickets-gateway.php:73
+msgid "Public key"
+msgstr "Klucz publiczny"
+
+#: includes/class-blokbay-tickets-gateway.php:75
+msgid "pk_live_... (checked on every webhook)."
+msgstr "pk_live_... (sprawdzany przy każdym webhooku)."
+
+#: includes/class-blokbay-tickets-gateway.php:78
+msgid "Webhook signing secret"
+msgstr "Sekret podpisu webhooka"
+
+#. translators: %s: webhook address of this site, to paste in the Blokbay dashboard.
+#: includes/class-blokbay-tickets-gateway.php:81
+#, php-format
+msgid "whsec_... In Blokbay set the webhook URL to: %s"
+msgstr "whsec_... W Blokbay ustaw adres webhooka na: %s"
+
+#: includes/class-blokbay-tickets-gateway.php:84
+msgid "API address"
+msgstr "Adres API"
+
+#: includes/class-blokbay-tickets-gateway.php:87
+msgid "Leave as it is."
+msgstr "Zostaw bez zmian."
+
+#: includes/class-blokbay-tickets-gateway.php:90
+msgid "Revenue split"
+msgstr "Podział przychodu"
+
+#: includes/class-blokbay-tickets-gateway.php:92
+msgid "Set the shares of each event in the \"Crypto ticket split\" tab of the ticket product, or in the box of the event (The Events Calendar, Tickera)."
+msgstr "Ustaw udziały każdego wydarzenia w zakładce „Podział przychodu z biletów w krypto” produktu-biletu lub w polu wydarzenia (The Events Calendar, Tickera)."
+
+#: includes/class-blokbay-tickets-gateway.php:95
+#: includes/class-blokbay-tickets-gateway.php:146
+#: includes/class-blokbay-tickets-report.php:109
+msgid "Main wallet"
+msgstr "Portfel główny"
+
+#: includes/class-blokbay-tickets-gateway.php:99
+msgid "Your EVM wallet (0x...), best the same one set in your Blokbay account. It receives the organizer share when an event has no organizer wallet, plus shipping, fees and products without shares."
+msgstr "Twój portfel EVM (0x...), najlepiej ten sam co na koncie Blokbay. Otrzymuje udział organizatora, gdy wydarzenie nie ma portfela organizatora, a także wysyłkę, opłaty i produkty bez udziałów."
+
+#: includes/class-blokbay-tickets-gateway.php:102
+msgid "Name of the main wallet"
+msgstr "Nazwa portfela głównego"
+
+#: includes/class-blokbay-tickets-gateway.php:107
+msgid "When an order cannot be split automatically"
+msgstr "Gdy zamówienia nie da się podzielić automatycznie"
+
+#: includes/class-blokbay-tickets-gateway.php:111
+msgid "Take the payment in full to the wallet of my Blokbay account and list the parts to pay in the order"
+msgstr "Przyjmij całą płatność na portfel mojego konta Blokbay i wypisz w zamówieniu części do wypłaty"
+
+#: includes/class-blokbay-tickets-gateway.php:112
+msgid "Do not offer this payment method for that order"
+msgstr "Nie oferuj tej metody płatności dla takiego zamówienia"
+
+#: includes/class-blokbay-tickets-gateway.php:114
+msgid "For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart."
+msgstr "Na przykład: podział jeszcze nieaktywny na koncie, zamówienie poniżej 10 USD, udział poniżej 1 USD lub więcej niż 7 portfeli w jednym koszyku."
+
+#. translators: 1: store currency, 2: list of accepted currencies.
+#: includes/class-blokbay-tickets-gateway.php:382
+#, php-format
+msgid "Blokbay accepts prices in %2$s. This store works in %1$s, so the payment method stays hidden at checkout."
+msgstr "Blokbay akceptuje ceny w %2$s. Ten sklep działa w %1$s, więc metoda płatności jest ukryta przy kasie."
+
+#: includes/class-blokbay-tickets-gateway.php:386
+msgid "Connect your Blokbay account: until then the payment method stays hidden at checkout."
+msgstr "Połącz swoje konto Blokbay: do tego czasu metoda płatności jest ukryta przy kasie."
+
+#: includes/class-blokbay-tickets-gateway.php:386
+msgid "Open your account with your email (no documents), add your wallet, create the keys in \"Payments on your site\", then paste the secret key, the public key and the webhook signing secret below."
+msgstr "Załóż konto przez e-mail (bez dokumentów), dodaj portfel, utwórz klucze w „Płatnościach na Twojej stronie”, a potem wklej poniżej klucz tajny, klucz publiczny i sekret podpisu webhooka."
+
+#: includes/class-blokbay-tickets-gateway.php:386
+msgid "Connect your Blokbay account"
+msgstr "Połącz swoje konto Blokbay"
+
+#: includes/class-blokbay-tickets-gateway.php:388
+msgid "Pricing: 1% per payment, no fixed costs. Every wallet receives its share minus the same 1%. Split payments are made in USDC or USDT on EVM networks; orders without partners can also be paid in the other coins enabled on your Blokbay account."
+msgstr "Cennik: 1% od płatności, bez kosztów stałych. Każdy portfel otrzymuje swój udział pomniejszony o ten sam 1%. Płatności dzielone odbywają się w USDC lub USDT w sieciach EVM; zamówienia bez partnerów można też opłacić innymi monetami włączonymi na Twoim koncie Blokbay."
+
+#: includes/class-blokbay-tickets-gateway.php:437
+msgid "automatic split is not active on your Blokbay account yet"
+msgstr "automatyczny podział nie jest jeszcze aktywny na Twoim koncie Blokbay"
+
+#: includes/class-blokbay-tickets-gateway.php:439
+msgid "the main wallet is not set in the payment settings"
+msgstr "portfel główny nie jest ustawiony w ustawieniach płatności"
+
+#: includes/class-blokbay-tickets-gateway.php:441
+msgid "more than 7 wallets in one order"
+msgstr "więcej niż 7 portfeli w jednym zamówieniu"
+
+#: includes/class-blokbay-tickets-gateway.php:443
+msgid "the order is below 10 USD (or the equivalent)"
+msgstr "zamówienie jest poniżej 10 USD (lub równowartości)"
+
+#: includes/class-blokbay-tickets-gateway.php:446
+msgid "a share is below 1 USD (or the equivalent)"
+msgstr "udział jest poniżej 1 USD (lub równowartości)"
+
+#: includes/class-blokbay-tickets-gateway.php:448
+msgid "the whole order goes to one wallet that is not the main wallet"
+msgstr "całe zamówienie trafia na jeden portfel, który nie jest portfelem głównym"
+
+#: includes/class-blokbay-tickets-gateway.php:450
+msgid "a wallet is blocked by the issuer of the coin"
+msgstr "portfel jest zablokowany przez emitenta monety"
+
+#: includes/class-blokbay-tickets-gateway.php:452
+msgid "the split was refused by Blokbay"
+msgstr "Blokbay odrzucił podział"
+
+#: includes/class-blokbay-tickets-gateway.php:464
+msgid "Crypto payments are not available for orders in this currency."
+msgstr "Płatności kryptowalutami nie są dostępne dla zamówień w tej walucie."
+
+#. translators: %s: order number.
+#: includes/class-blokbay-tickets-gateway.php:481
+#, php-format
+msgid "Tickets, order %s"
+msgstr "Bilety, zamówienie %s"
+
+#: includes/class-blokbay-tickets-gateway.php:502
+#: includes/class-blokbay-tickets-gateway.php:514
+msgid "The crypto payment could not be created for this order. Please try again or choose another method."
+msgstr "Nie udało się utworzyć płatności kryptowalutą dla tego zamówienia. Spróbuj ponownie lub wybierz inną metodę."
+
+#: includes/class-blokbay-tickets-gateway.php:508
+msgid "This order cannot be paid in crypto. Please choose another payment method."
+msgstr "Tego zamówienia nie można opłacić kryptowalutą. Wybierz inną metodę płatności."
+
+#: includes/class-blokbay-tickets-gateway.php:564
+msgid "Waiting for the crypto payment (Blokbay)."
+msgstr "Oczekiwanie na płatność kryptowalutą (Blokbay)."
+
+#. translators: 1: reason, 2: list of wallets and amounts.
+#: includes/class-blokbay-tickets-gateway.php:567
+#, php-format
+msgid "Blokbay Crypto Tickets: this order is not split automatically (%1$s). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2$s"
+msgstr "Blokbay Crypto Tickets: to zamówienie nie jest dzielone automatycznie (%1$s). Cała płatność trafia na portfel Twojego konta Blokbay; wypłać te części samodzielnie: %2$s"
+
+#: includes/class-blokbay-tickets-gateway.php:784
+msgid "Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed."
+msgstr "Blokbay Crypto Tickets: płatność nie pasuje do tego zamówienia (kwota lub portfele). Sprawdź ją na swoim koncie Blokbay; zamówienie nie zostało zmienione."
+
+#. translators: 1: coin, 2: network, 3: transaction hash, 4: list of wallets and amounts.
+#: includes/class-blokbay-tickets-gateway.php:794
+#, php-format
+msgid "Blokbay Crypto Tickets: paid in %1$s on %2$s, transaction %3$s. Shares paid to: %4$s"
+msgstr "Blokbay Crypto Tickets: zapłacono w %1$s w sieci %2$s, transakcja %3$s. Udziały wypłacone do: %4$s"
+
+#. translators: 1: coin, 2: network, 3: transaction hash.
+#: includes/class-blokbay-tickets-gateway.php:797
+#, php-format
+msgid "Blokbay Crypto Tickets: paid in %1$s on %2$s, transaction %3$s."
+msgstr "Blokbay Crypto Tickets: zapłacono w %1$s w sieci %2$s, transakcja %3$s."
+
+#: includes/class-blokbay-tickets-gateway.php:803
+msgid "Blokbay Crypto Tickets: the crypto payment was not made in time."
+msgstr "Blokbay Crypto Tickets: płatność kryptowalutą nie została wykonana na czas."
+
+#: includes/class-blokbay-tickets-gateway.php:886
+msgid "Blokbay Crypto Tickets: blockchain payments cannot be reversed by the plugin. Each wallet that received a share refunds its own part, as agreed with the buyer."
+msgstr "Blokbay Crypto Tickets: płatności w blockchainie nie mogą zostać cofnięte przez wtyczkę. Każdy portfel, który otrzymał udział, zwraca swoją część zgodnie z ustaleniami z kupującym."
+
+#: includes/class-blokbay-tickets-report.php:29
+msgid "Crypto tickets"
+msgstr "Bilety za krypto"
+
+#: includes/class-blokbay-tickets-report.php:117
+msgid "Crypto tickets: revenue and shares per event"
+msgstr "Bilety za krypto: przychód i udziały według wydarzeń"
+
+#: includes/class-blokbay-tickets-report.php:119
+msgid "Period"
+msgstr "Okres"
+
+#: includes/class-blokbay-tickets-report.php:121
+msgid "Last 30 days"
+msgstr "Ostatnie 30 dni"
+
+#: includes/class-blokbay-tickets-report.php:122
+msgid "Last 90 days"
+msgstr "Ostatnie 90 dni"
+
+#: includes/class-blokbay-tickets-report.php:123
+msgid "Last 12 months"
+msgstr "Ostatnie 12 miesięcy"
+
+#: includes/class-blokbay-tickets-report.php:124
+msgid "All"
+msgstr "Wszystko"
+
+#: includes/class-blokbay-tickets-report.php:128
+msgid "Show"
+msgstr "Pokaż"
+
+#: includes/class-blokbay-tickets-report.php:129
+msgid "Paid orders of the \"Crypto tickets\" payment method. Shares are net of the 1% fee. \"Paid on payment\" went straight to the wallet when the buyer paid; \"To pay yourself\" was received in full by the wallet of your Blokbay account because the order could not be split."
+msgstr "Opłacone zamówienia metodą „Bilety za krypto”. Udziały są podane po odjęciu opłaty 1%. „Wypłacone przy płatności” trafiło prosto na portfel, gdy kupujący zapłacił; „Do wypłaty przez Ciebie” otrzymał w całości portfel Twojego konta Blokbay, bo zamówienia nie dało się podzielić."
+
+#. translators: %d: number of orders.
+#: includes/class-blokbay-tickets-report.php:132
+#, php-format
+msgid "Only the latest %d orders are counted: choose a shorter period."
+msgstr "Liczone są tylko ostatnie %d zamówienia: wybierz krótszy okres."
+
+#: includes/class-blokbay-tickets-report.php:135
+msgid "No paid ticket orders in this period yet."
+msgstr "Brak opłaconych zamówień biletów w tym okresie."
+
+#: includes/class-blokbay-tickets-report.php:140
+msgid "Event"
+msgstr "Wydarzenie"
+
+#: includes/class-blokbay-tickets-report.php:140
+msgid "Tickets"
+msgstr "Bilety"
+
+#: includes/class-blokbay-tickets-report.php:140
+msgid "Orders"
+msgstr "Zamówienia"
+
+#: includes/class-blokbay-tickets-report.php:140
+msgid "Revenue"
+msgstr "Przychód"
+
+#. translators: %s: amount with currency.
+#: includes/class-blokbay-tickets-report.php:148
+#, php-format
+msgid "%s paid on payment"
+msgstr "%s wypłacone przy płatności"
+
+#. translators: %s: amount with currency.
+#: includes/class-blokbay-tickets-report.php:152
+#, php-format
+msgid "%s to pay yourself"
+msgstr "%s do wypłaty przez Ciebie"

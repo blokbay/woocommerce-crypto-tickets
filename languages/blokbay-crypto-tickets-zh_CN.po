@@ -1,0 +1,466 @@
+# Copyright (C) 2026 Blokbay
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Blokbay Crypto Tickets for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blokbay-crypto-tickets\n"
+"Last-Translator: Blokbay <mail@blokbay.com>\n"
+"Language-Team: 简体中文\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"X-Domain: blokbay-crypto-tickets\n"
+
+#. Plugin Name of the plugin
+#: blokbay-crypto-tickets.php
+msgid "Blokbay Crypto Tickets for WooCommerce – Sell Event Tickets with USDT, USDC"
+msgstr "Blokbay Crypto Tickets for WooCommerce – 用 USDT、USDC 销售活动门票"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: blokbay-crypto-tickets.php
+msgid "https://blokbay.com"
+msgstr "https://blokbay.com"
+
+#. Description of the plugin
+#: blokbay-crypto-tickets.php
+msgid "Sell event tickets with crypto (USDT, USDC) and split the revenue between the organizer, the venue and other partners at the moment of payment, straight to their wallets. Works with ticket products of Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce and any WooCommerce product. 1% per payment, no monthly fee."
+msgstr "用加密货币（USDT、USDC）销售活动门票，并在付款时将收入在主办方、场地和其他合作方之间分配，直接打入他们的钱包。适用于 Event Tickets Plus、FooEvents、Tickera、Event Tickets Manager for WooCommerce 的门票以及任何 WooCommerce 商品。每笔付款 1%，无月费。"
+
+#. Author of the plugin
+#: blokbay-crypto-tickets.php
+msgid "Blokbay"
+msgstr "Blokbay"
+
+#: blokbay-crypto-tickets.php:112
+#: includes/class-blokbay-tickets-events.php:117
+#: includes/class-blokbay-tickets-events.php:149
+msgid "Crypto ticket split"
+msgstr "加密货币门票分账"
+
+#: blokbay-crypto-tickets.php:128
+msgid "Split at the moment of payment:"
+msgstr "在付款时分账："
+
+#. translators: %s: reason.
+#: blokbay-crypto-tickets.php:131
+#, php-format
+msgid "Not split automatically (%s): the payment went in full to the wallet of your Blokbay account. Pay these parts yourself:"
+msgstr "未自动分账（%s）：款项已全额进入你的 Blokbay 账户钱包。请自行支付以下份额："
+
+#: blokbay-crypto-tickets.php:133
+msgid "Paid in full to the wallet of your Blokbay account (no partners for these tickets)."
+msgstr "已全额支付到你的 Blokbay 账户钱包（这些门票没有合作方）。"
+
+#: blokbay-crypto-tickets.php:138
+#: includes/class-blokbay-tickets-gateway.php:821
+msgid "the rest, minus the 1% fee"
+msgstr "剩余部分，扣除 1% 手续费"
+
+#: blokbay-crypto-tickets.php:139
+#: includes/class-blokbay-tickets-events.php:192
+msgid "Recipient"
+msgstr "收款方"
+
+#: blokbay-crypto-tickets.php:153
+msgid "Settings"
+msgstr "设置"
+
+#: blokbay-crypto-tickets.php:154
+msgid "Summary"
+msgstr "汇总"
+
+#: includes/class-blokbay-tickets-blocks.php:65
+#: includes/class-blokbay-tickets-gateway.php:37
+#: includes/class-blokbay-tickets-gateway.php:60
+msgid "Pay with crypto (USDT, USDC)"
+msgstr "用加密货币支付（USDT、USDC）"
+
+#: includes/class-blokbay-tickets-blocks.php:66
+#: includes/class-blokbay-tickets-gateway.php:38
+#: includes/class-blokbay-tickets-gateway.php:65
+msgid "Pay from your wallet or an exchange."
+msgstr "从你的钱包或交易所付款。"
+
+#. translators: %s: event title.
+#: includes/class-blokbay-tickets-events.php:136
+#, php-format
+msgid "This ticket uses the shares of the event \"%s\". Fill in the fields below only to give this ticket different shares."
+msgstr "此门票使用活动“%s”的份额。只有想给此门票设置不同份额时才需要填写下面的字段。"
+
+#: includes/class-blokbay-tickets-events.php:173
+msgid "These shares apply to every ticket of this event sold with WooCommerce, unless a ticket has its own shares."
+msgstr "这些份额适用于此活动通过 WooCommerce 售出的每张门票，设有自己份额的门票除外。"
+
+#: includes/class-blokbay-tickets-events.php:191
+msgid "Each ticket sold is split at the moment of payment: every wallet receives its share straight away, minus the same 1% Blokbay fee. The organizer receives what the partners leave. Leave everything empty to receive the whole price in the main wallet."
+msgstr "每张售出的门票在付款时分账：每个钱包立即收到自己的份额，并扣除相同的 1% Blokbay 手续费。主办方获得合作方之外的剩余部分。全部留空则整笔票款进入主钱包。"
+
+#: includes/class-blokbay-tickets-events.php:192
+msgid "Name"
+msgstr "名称"
+
+#: includes/class-blokbay-tickets-events.php:192
+msgid "Wallet (EVM, 0x...)"
+msgstr "钱包（EVM，0x...）"
+
+#: includes/class-blokbay-tickets-events.php:192
+msgid "Share (%)"
+msgstr "份额（%）"
+
+#. translators: %d: partner number.
+#: includes/class-blokbay-tickets-events.php:193
+#: includes/class-blokbay-tickets-events.php:351
+msgid "Organizer"
+msgstr "主办方"
+
+#: includes/class-blokbay-tickets-events.php:195
+msgid "Empty = main wallet of the store"
+msgstr "留空 = 商店主钱包"
+
+#. translators: %s: percentage left to the organizer.
+#: includes/class-blokbay-tickets-events.php:197
+#, php-format
+msgid "%s%% (the rest)"
+msgstr "%s%%（剩余部分）"
+
+#. translators: %d: partner number (1 to 6).
+#: includes/class-blokbay-tickets-events.php:201
+#, php-format
+msgid "Partner %d (venue, co-organizer, artist...)"
+msgstr "合作方 %d（场地、联合主办方、艺人……）"
+
+#: includes/class-blokbay-tickets-events.php:207
+msgid "Up to 7 wallets per payment, the organizer included. Use USDC/USDT wallets on EVM networks (Ethereum, Polygon, BNB Chain, Base, Arbitrum): the same address receives on every network. Shares are percentages of the ticket price with at most 2 decimals; together they cannot exceed 100%."
+msgstr "每笔付款最多 7 个钱包，包括主办方。请使用 EVM 网络（Ethereum、Polygon、BNB Chain、Base、Arbitrum）上的 USDC/USDT 钱包：同一地址可在所有网络收款。份额是门票价格的百分比，最多 2 位小数；合计不能超过 100%。"
+
+#: includes/class-blokbay-tickets-events.php:215
+msgid "Automatic split is not active on your Blokbay account yet: orders are paid in full to the wallet of your Blokbay account and each order lists the parts you have to pay yourself. You can set the shares now; they are used as soon as the split is active."
+msgstr "你的 Blokbay 账户尚未开通自动分账：订单款项会全额进入你的 Blokbay 账户钱包，每个订单会列出需要你自行支付的份额。你现在就可以设置份额，分账开通后立即生效。"
+
+#: includes/class-blokbay-tickets-events.php:320
+msgid "the wallet is missing."
+msgstr "缺少钱包。"
+
+#: includes/class-blokbay-tickets-events.php:322
+msgid "the wallet has a typing error (wrong checksum): copy it again from the wallet app."
+msgstr "钱包地址有输入错误（校验和不正确）：请从钱包应用重新复制。"
+
+#: includes/class-blokbay-tickets-events.php:325
+msgid "this is not an EVM wallet address (0x followed by 40 characters)."
+msgstr "这不是 EVM 钱包地址（0x 加 40 个字符）。"
+
+#: includes/class-blokbay-tickets-events.php:327
+msgid "the same wallet appears twice."
+msgstr "同一个钱包出现了两次。"
+
+#: includes/class-blokbay-tickets-events.php:329
+msgid "the share must be a percentage above 0 and below 100, with at most 2 decimals."
+msgstr "份额必须是大于 0、小于 100 的百分比，最多 2 位小数。"
+
+#: includes/class-blokbay-tickets-events.php:331
+msgid "the shares of the partners add up to more than 100%."
+msgstr "合作方的份额合计超过 100%。"
+
+#: includes/class-blokbay-tickets-events.php:333
+msgid "at most 6 partners besides the organizer."
+msgstr "除主办方外最多 6 个合作方。"
+
+#: includes/class-blokbay-tickets-events.php:335
+msgid "value not valid."
+msgstr "值无效。"
+
+#: includes/class-blokbay-tickets-events.php:348
+msgid "Crypto ticket split: the shares were not saved."
+msgstr "加密货币门票分账：份额未保存。"
+
+#. translators: %d: partner number.
+#: includes/class-blokbay-tickets-events.php:351
+#, php-format
+msgid "Partner %d"
+msgstr "合作方 %d"
+
+#: includes/class-blokbay-tickets-events.php:353
+#: includes/class-blokbay-tickets-report.php:140
+msgid "Shares"
+msgstr "份额"
+
+#: includes/class-blokbay-tickets-gateway.php:30
+msgid "Crypto tickets (Blokbay)"
+msgstr "加密货币门票（Blokbay）"
+
+#: includes/class-blokbay-tickets-gateway.php:31
+msgid "Sell event tickets for crypto (USDT, USDC). At the moment of payment a public contract pays each share straight to the wallets of the organizer, the venue and the other partners. 1% per payment, no fixed costs, Blokbay never holds the money."
+msgstr "用加密货币（USDT、USDC）销售活动门票。付款时，一个公开合约会把每份份额直接打入主办方、场地和其他合作方的钱包。每笔付款 1%，无固定费用，Blokbay 从不托管资金。"
+
+#: includes/class-blokbay-tickets-gateway.php:52
+msgid "Enable"
+msgstr "启用"
+
+#: includes/class-blokbay-tickets-gateway.php:54
+msgid "Enable crypto ticket payments with Blokbay"
+msgstr "启用 Blokbay 加密货币门票支付"
+
+#: includes/class-blokbay-tickets-gateway.php:58
+msgid "Title"
+msgstr "标题"
+
+#: includes/class-blokbay-tickets-gateway.php:63
+msgid "Description"
+msgstr "描述"
+
+#: includes/class-blokbay-tickets-gateway.php:68
+msgid "Secret key"
+msgstr "密钥"
+
+#: includes/class-blokbay-tickets-gateway.php:70
+msgid "sk_live_... from your Blokbay account, Payments on your site."
+msgstr "sk_live_...，来自你的 Blokbay 账户“你网站上的付款”。"
+
+#: includes/class-blokbay-tickets-gateway.php:73
+msgid "Public key"
+msgstr "公钥"
+
+#: includes/class-blokbay-tickets-gateway.php:75
+msgid "pk_live_... (checked on every webhook)."
+msgstr "pk_live_...（每次 webhook 都会校验）。"
+
+#: includes/class-blokbay-tickets-gateway.php:78
+msgid "Webhook signing secret"
+msgstr "Webhook 签名密钥"
+
+#. translators: %s: webhook address of this site, to paste in the Blokbay dashboard.
+#: includes/class-blokbay-tickets-gateway.php:81
+#, php-format
+msgid "whsec_... In Blokbay set the webhook URL to: %s"
+msgstr "whsec_... 在 Blokbay 中将 webhook 地址设置为：%s"
+
+#: includes/class-blokbay-tickets-gateway.php:84
+msgid "API address"
+msgstr "API 地址"
+
+#: includes/class-blokbay-tickets-gateway.php:87
+msgid "Leave as it is."
+msgstr "保持不变。"
+
+#: includes/class-blokbay-tickets-gateway.php:90
+msgid "Revenue split"
+msgstr "收入分账"
+
+#: includes/class-blokbay-tickets-gateway.php:92
+msgid "Set the shares of each event in the \"Crypto ticket split\" tab of the ticket product, or in the box of the event (The Events Calendar, Tickera)."
+msgstr "在门票商品的“加密货币门票分账”选项卡中，或在活动的设置框中（The Events Calendar、Tickera）设置每个活动的份额。"
+
+#: includes/class-blokbay-tickets-gateway.php:95
+#: includes/class-blokbay-tickets-gateway.php:146
+#: includes/class-blokbay-tickets-report.php:109
+msgid "Main wallet"
+msgstr "主钱包"
+
+#: includes/class-blokbay-tickets-gateway.php:99
+msgid "Your EVM wallet (0x...), best the same one set in your Blokbay account. It receives the organizer share when an event has no organizer wallet, plus shipping, fees and products without shares."
+msgstr "你的 EVM 钱包（0x...），最好与 Blokbay 账户中设置的相同。当活动没有主办方钱包时，它接收主办方的份额，以及运费、附加费和没有份额的商品。"
+
+#: includes/class-blokbay-tickets-gateway.php:102
+msgid "Name of the main wallet"
+msgstr "主钱包名称"
+
+#: includes/class-blokbay-tickets-gateway.php:107
+msgid "When an order cannot be split automatically"
+msgstr "订单无法自动分账时"
+
+#: includes/class-blokbay-tickets-gateway.php:111
+msgid "Take the payment in full to the wallet of my Blokbay account and list the parts to pay in the order"
+msgstr "将款项全额收入我的 Blokbay 账户钱包，并在订单中列出需支付的份额"
+
+#: includes/class-blokbay-tickets-gateway.php:112
+msgid "Do not offer this payment method for that order"
+msgstr "不为该订单提供此支付方式"
+
+#: includes/class-blokbay-tickets-gateway.php:114
+msgid "For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart."
+msgstr "例如：账户尚未开通分账、订单低于 10 USD、某份额低于 1 USD，或一个购物车中超过 7 个钱包。"
+
+#. translators: 1: store currency, 2: list of accepted currencies.
+#: includes/class-blokbay-tickets-gateway.php:382
+#, php-format
+msgid "Blokbay accepts prices in %2$s. This store works in %1$s, so the payment method stays hidden at checkout."
+msgstr "Blokbay 接受以 %2$s 计价。此商店使用 %1$s，因此结账时不会显示此支付方式。"
+
+#: includes/class-blokbay-tickets-gateway.php:386
+msgid "Connect your Blokbay account: until then the payment method stays hidden at checkout."
+msgstr "请连接你的 Blokbay 账户：在此之前结账时不会显示此支付方式。"
+
+#: includes/class-blokbay-tickets-gateway.php:386
+msgid "Open your account with your email (no documents), add your wallet, create the keys in \"Payments on your site\", then paste the secret key, the public key and the webhook signing secret below."
+msgstr "用你的邮箱开户（无需任何文件），添加你的钱包，在“你网站上的付款”中创建密钥，然后在下方粘贴密钥、公钥和 webhook 签名密钥。"
+
+#: includes/class-blokbay-tickets-gateway.php:386
+msgid "Connect your Blokbay account"
+msgstr "连接你的 Blokbay 账户"
+
+#: includes/class-blokbay-tickets-gateway.php:388
+msgid "Pricing: 1% per payment, no fixed costs. Every wallet receives its share minus the same 1%. Split payments are made in USDC or USDT on EVM networks; orders without partners can also be paid in the other coins enabled on your Blokbay account."
+msgstr "价格：每笔付款 1%，无固定费用。每个钱包收到自己的份额并扣除相同的 1%。分账付款使用 EVM 网络上的 USDC 或 USDT；没有合作方的订单也可以用你 Blokbay 账户中启用的其他币种支付。"
+
+#: includes/class-blokbay-tickets-gateway.php:437
+msgid "automatic split is not active on your Blokbay account yet"
+msgstr "你的 Blokbay 账户尚未开通自动分账"
+
+#: includes/class-blokbay-tickets-gateway.php:439
+msgid "the main wallet is not set in the payment settings"
+msgstr "付款设置中未设置主钱包"
+
+#: includes/class-blokbay-tickets-gateway.php:441
+msgid "more than 7 wallets in one order"
+msgstr "一个订单中超过 7 个钱包"
+
+#: includes/class-blokbay-tickets-gateway.php:443
+msgid "the order is below 10 USD (or the equivalent)"
+msgstr "订单低于 10 USD（或等值金额）"
+
+#: includes/class-blokbay-tickets-gateway.php:446
+msgid "a share is below 1 USD (or the equivalent)"
+msgstr "某份额低于 1 USD（或等值金额）"
+
+#: includes/class-blokbay-tickets-gateway.php:448
+msgid "the whole order goes to one wallet that is not the main wallet"
+msgstr "整个订单只进入一个钱包，而它不是主钱包"
+
+#: includes/class-blokbay-tickets-gateway.php:450
+msgid "a wallet is blocked by the issuer of the coin"
+msgstr "某个钱包被该币种的发行方冻结"
+
+#: includes/class-blokbay-tickets-gateway.php:452
+msgid "the split was refused by Blokbay"
+msgstr "Blokbay 拒绝了分账"
+
+#: includes/class-blokbay-tickets-gateway.php:464
+msgid "Crypto payments are not available for orders in this currency."
+msgstr "此币种的订单不支持加密货币支付。"
+
+#. translators: %s: order number.
+#: includes/class-blokbay-tickets-gateway.php:481
+#, php-format
+msgid "Tickets, order %s"
+msgstr "门票，订单 %s"
+
+#: includes/class-blokbay-tickets-gateway.php:502
+#: includes/class-blokbay-tickets-gateway.php:514
+msgid "The crypto payment could not be created for this order. Please try again or choose another method."
+msgstr "无法为此订单创建加密货币付款。请重试或选择其他支付方式。"
+
+#: includes/class-blokbay-tickets-gateway.php:508
+msgid "This order cannot be paid in crypto. Please choose another payment method."
+msgstr "此订单无法用加密货币支付。请选择其他支付方式。"
+
+#: includes/class-blokbay-tickets-gateway.php:564
+msgid "Waiting for the crypto payment (Blokbay)."
+msgstr "等待加密货币付款（Blokbay）。"
+
+#. translators: 1: reason, 2: list of wallets and amounts.
+#: includes/class-blokbay-tickets-gateway.php:567
+#, php-format
+msgid "Blokbay Crypto Tickets: this order is not split automatically (%1$s). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2$s"
+msgstr "Blokbay Crypto Tickets：此订单未自动分账（%1$s）。款项全额进入你的 Blokbay 账户钱包；请自行支付以下份额：%2$s"
+
+#: includes/class-blokbay-tickets-gateway.php:784
+msgid "Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed."
+msgstr "Blokbay Crypto Tickets：该付款与此订单不符（金额或钱包）。请在你的 Blokbay 账户中核对；订单未作更改。"
+
+#. translators: 1: coin, 2: network, 3: transaction hash, 4: list of wallets and amounts.
+#: includes/class-blokbay-tickets-gateway.php:794
+#, php-format
+msgid "Blokbay Crypto Tickets: paid in %1$s on %2$s, transaction %3$s. Shares paid to: %4$s"
+msgstr "Blokbay Crypto Tickets：已通过 %2$s 以 %1$s 支付，交易 %3$s。份额已支付给：%4$s"
+
+#. translators: 1: coin, 2: network, 3: transaction hash.
+#: includes/class-blokbay-tickets-gateway.php:797
+#, php-format
+msgid "Blokbay Crypto Tickets: paid in %1$s on %2$s, transaction %3$s."
+msgstr "Blokbay Crypto Tickets：已通过 %2$s 以 %1$s 支付，交易 %3$s。"
+
+#: includes/class-blokbay-tickets-gateway.php:803
+msgid "Blokbay Crypto Tickets: the crypto payment was not made in time."
+msgstr "Blokbay Crypto Tickets：加密货币付款未按时完成。"
+
+#: includes/class-blokbay-tickets-gateway.php:886
+msgid "Blokbay Crypto Tickets: blockchain payments cannot be reversed by the plugin. Each wallet that received a share refunds its own part, as agreed with the buyer."
+msgstr "Blokbay Crypto Tickets：区块链付款无法由插件撤回。每个收到份额的钱包按与买家的约定退还自己的部分。"
+
+#: includes/class-blokbay-tickets-report.php:29
+msgid "Crypto tickets"
+msgstr "加密货币门票"
+
+#: includes/class-blokbay-tickets-report.php:117
+msgid "Crypto tickets: revenue and shares per event"
+msgstr "加密货币门票：各活动的收入与份额"
+
+#: includes/class-blokbay-tickets-report.php:119
+msgid "Period"
+msgstr "时间段"
+
+#: includes/class-blokbay-tickets-report.php:121
+msgid "Last 30 days"
+msgstr "最近 30 天"
+
+#: includes/class-blokbay-tickets-report.php:122
+msgid "Last 90 days"
+msgstr "最近 90 天"
+
+#: includes/class-blokbay-tickets-report.php:123
+msgid "Last 12 months"
+msgstr "最近 12 个月"
+
+#: includes/class-blokbay-tickets-report.php:124
+msgid "All"
+msgstr "全部"
+
+#: includes/class-blokbay-tickets-report.php:128
+msgid "Show"
+msgstr "显示"
+
+#: includes/class-blokbay-tickets-report.php:129
+msgid "Paid orders of the \"Crypto tickets\" payment method. Shares are net of the 1% fee. \"Paid on payment\" went straight to the wallet when the buyer paid; \"To pay yourself\" was received in full by the wallet of your Blokbay account because the order could not be split."
+msgstr "使用“加密货币门票”支付方式的已付款订单。份额已扣除 1% 手续费。“付款时已支付”在买家付款时直接进入钱包；“需自行支付”因订单无法分账而由你的 Blokbay 账户钱包全额收取。"
+
+#. translators: %d: number of orders.
+#: includes/class-blokbay-tickets-report.php:132
+#, php-format
+msgid "Only the latest %d orders are counted: choose a shorter period."
+msgstr "仅统计最近 %d 个订单：请选择更短的时间段。"
+
+#: includes/class-blokbay-tickets-report.php:135
+msgid "No paid ticket orders in this period yet."
+msgstr "此时间段内还没有已付款的门票订单。"
+
+#: includes/class-blokbay-tickets-report.php:140
+msgid "Event"
+msgstr "活动"
+
+#: includes/class-blokbay-tickets-report.php:140
+msgid "Tickets"
+msgstr "门票"
+
+#: includes/class-blokbay-tickets-report.php:140
+msgid "Orders"
+msgstr "订单"
+
+#: includes/class-blokbay-tickets-report.php:140
+msgid "Revenue"
+msgstr "收入"
+
+#. translators: %s: amount with currency.
+#: includes/class-blokbay-tickets-report.php:148
+#, php-format
+msgid "%s paid on payment"
+msgstr "%s 付款时已支付"
+
+#. translators: %s: amount with currency.
+#: includes/class-blokbay-tickets-report.php:152
+#, php-format
+msgid "%s to pay yourself"
+msgstr "%s 需自行支付"

@@ -1,0 +1,466 @@
+# Copyright (C) 2026 Blokbay
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Blokbay Crypto Tickets for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blokbay-crypto-tickets\n"
+"Last-Translator: Blokbay <mail@blokbay.com>\n"
+"Language-Team: 한국어\n"
+"Language: ko_KR\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"X-Domain: blokbay-crypto-tickets\n"
+
+#. Plugin Name of the plugin
+#: blokbay-crypto-tickets.php
+msgid "Blokbay Crypto Tickets for WooCommerce – Sell Event Tickets with USDT, USDC"
+msgstr "Blokbay Crypto Tickets for WooCommerce – USDT, USDC로 이벤트 티켓 판매"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: blokbay-crypto-tickets.php
+msgid "https://blokbay.com"
+msgstr "https://blokbay.com"
+
+#. Description of the plugin
+#: blokbay-crypto-tickets.php
+msgid "Sell event tickets with crypto (USDT, USDC) and split the revenue between the organizer, the venue and other partners at the moment of payment, straight to their wallets. Works with ticket products of Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce and any WooCommerce product. 1% per payment, no monthly fee."
+msgstr "이벤트 티켓을 암호화폐(USDT, USDC)로 판매하고, 결제 순간에 수익을 주최자, 공연장, 다른 파트너에게 나누어 각자의 지갑으로 바로 보냅니다. Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce의 티켓과 모든 WooCommerce 상품에서 작동합니다. 결제당 1%, 월 요금 없음."
+
+#. Author of the plugin
+#: blokbay-crypto-tickets.php
+msgid "Blokbay"
+msgstr "Blokbay"
+
+#: blokbay-crypto-tickets.php:112
+#: includes/class-blokbay-tickets-events.php:117
+#: includes/class-blokbay-tickets-events.php:149
+msgid "Crypto ticket split"
+msgstr "암호화폐 티켓 수익 분배"
+
+#: blokbay-crypto-tickets.php:128
+msgid "Split at the moment of payment:"
+msgstr "결제 시 분배됨:"
+
+#. translators: %s: reason.
+#: blokbay-crypto-tickets.php:131
+#, php-format
+msgid "Not split automatically (%s): the payment went in full to the wallet of your Blokbay account. Pay these parts yourself:"
+msgstr "자동으로 분배되지 않음(%s): 결제 금액 전액이 Blokbay 계정의 지갑으로 들어갔습니다. 다음 몫은 직접 지급하세요:"
+
+#: blokbay-crypto-tickets.php:133
+msgid "Paid in full to the wallet of your Blokbay account (no partners for these tickets)."
+msgstr "전액이 Blokbay 계정의 지갑으로 결제되었습니다(이 티켓에는 파트너가 없습니다)."
+
+#: blokbay-crypto-tickets.php:138
+#: includes/class-blokbay-tickets-gateway.php:821
+msgid "the rest, minus the 1% fee"
+msgstr "나머지, 1% 수수료 차감"
+
+#: blokbay-crypto-tickets.php:139
+#: includes/class-blokbay-tickets-events.php:192
+msgid "Recipient"
+msgstr "수취인"
+
+#: blokbay-crypto-tickets.php:153
+msgid "Settings"
+msgstr "설정"
+
+#: blokbay-crypto-tickets.php:154
+msgid "Summary"
+msgstr "요약"
+
+#: includes/class-blokbay-tickets-blocks.php:65
+#: includes/class-blokbay-tickets-gateway.php:37
+#: includes/class-blokbay-tickets-gateway.php:60
+msgid "Pay with crypto (USDT, USDC)"
+msgstr "암호화폐로 결제(USDT, USDC)"
+
+#: includes/class-blokbay-tickets-blocks.php:66
+#: includes/class-blokbay-tickets-gateway.php:38
+#: includes/class-blokbay-tickets-gateway.php:65
+msgid "Pay from your wallet or an exchange."
+msgstr "지갑이나 거래소에서 결제하세요."
+
+#. translators: %s: event title.
+#: includes/class-blokbay-tickets-events.php:136
+#, php-format
+msgid "This ticket uses the shares of the event \"%s\". Fill in the fields below only to give this ticket different shares."
+msgstr "이 티켓은 이벤트 \"%s\"의 분배율을 사용합니다. 이 티켓에 다른 분배율을 적용하려는 경우에만 아래 항목을 입력하세요."
+
+#: includes/class-blokbay-tickets-events.php:173
+msgid "These shares apply to every ticket of this event sold with WooCommerce, unless a ticket has its own shares."
+msgstr "이 분배율은 WooCommerce로 판매되는 이 이벤트의 모든 티켓에 적용됩니다. 자체 분배율이 있는 티켓은 제외됩니다."
+
+#: includes/class-blokbay-tickets-events.php:191
+msgid "Each ticket sold is split at the moment of payment: every wallet receives its share straight away, minus the same 1% Blokbay fee. The organizer receives what the partners leave. Leave everything empty to receive the whole price in the main wallet."
+msgstr "판매된 각 티켓은 결제 순간에 분배됩니다. 모든 지갑이 동일한 1% Blokbay 수수료를 뺀 자기 몫을 즉시 받습니다. 주최자는 파트너 몫을 뺀 나머지를 받습니다. 전체 금액을 메인 지갑으로 받으려면 모두 비워 두세요."
+
+#: includes/class-blokbay-tickets-events.php:192
+msgid "Name"
+msgstr "이름"
+
+#: includes/class-blokbay-tickets-events.php:192
+msgid "Wallet (EVM, 0x...)"
+msgstr "지갑(EVM, 0x...)"
+
+#: includes/class-blokbay-tickets-events.php:192
+msgid "Share (%)"
+msgstr "분배율(%)"
+
+#. translators: %d: partner number.
+#: includes/class-blokbay-tickets-events.php:193
+#: includes/class-blokbay-tickets-events.php:351
+msgid "Organizer"
+msgstr "주최자"
+
+#: includes/class-blokbay-tickets-events.php:195
+msgid "Empty = main wallet of the store"
+msgstr "비워 두면 = 스토어의 메인 지갑"
+
+#. translators: %s: percentage left to the organizer.
+#: includes/class-blokbay-tickets-events.php:197
+#, php-format
+msgid "%s%% (the rest)"
+msgstr "%s%% (나머지)"
+
+#. translators: %d: partner number (1 to 6).
+#: includes/class-blokbay-tickets-events.php:201
+#, php-format
+msgid "Partner %d (venue, co-organizer, artist...)"
+msgstr "파트너 %d (공연장, 공동 주최자, 아티스트...)"
+
+#: includes/class-blokbay-tickets-events.php:207
+msgid "Up to 7 wallets per payment, the organizer included. Use USDC/USDT wallets on EVM networks (Ethereum, Polygon, BNB Chain, Base, Arbitrum): the same address receives on every network. Shares are percentages of the ticket price with at most 2 decimals; together they cannot exceed 100%."
+msgstr "결제당 주최자를 포함해 최대 7개의 지갑. EVM 네트워크(Ethereum, Polygon, BNB Chain, Base, Arbitrum)의 USDC/USDT 지갑을 사용하세요. 같은 주소로 모든 네트워크에서 받을 수 있습니다. 분배율은 티켓 가격의 퍼센트이며 소수점 둘째 자리까지 가능하고, 합계가 100%를 넘을 수 없습니다."
+
+#: includes/class-blokbay-tickets-events.php:215
+msgid "Automatic split is not active on your Blokbay account yet: orders are paid in full to the wallet of your Blokbay account and each order lists the parts you have to pay yourself. You can set the shares now; they are used as soon as the split is active."
+msgstr "Blokbay 계정에서 자동 분배가 아직 활성화되지 않았습니다. 주문 금액은 전액 Blokbay 계정의 지갑으로 결제되고, 각 주문에 직접 지급해야 할 몫이 표시됩니다. 분배율은 지금 설정할 수 있으며, 분배가 활성화되는 즉시 사용됩니다."
+
+#: includes/class-blokbay-tickets-events.php:320
+msgid "the wallet is missing."
+msgstr "지갑이 없습니다."
+
+#: includes/class-blokbay-tickets-events.php:322
+msgid "the wallet has a typing error (wrong checksum): copy it again from the wallet app."
+msgstr "지갑 주소에 오타가 있습니다(체크섬 오류). 지갑 앱에서 다시 복사하세요."
+
+#: includes/class-blokbay-tickets-events.php:325
+msgid "this is not an EVM wallet address (0x followed by 40 characters)."
+msgstr "EVM 지갑 주소가 아닙니다(0x 뒤에 40자)."
+
+#: includes/class-blokbay-tickets-events.php:327
+msgid "the same wallet appears twice."
+msgstr "같은 지갑이 두 번 입력되었습니다."
+
+#: includes/class-blokbay-tickets-events.php:329
+msgid "the share must be a percentage above 0 and below 100, with at most 2 decimals."
+msgstr "분배율은 0보다 크고 100보다 작은 퍼센트여야 하며, 소수점 둘째 자리까지 가능합니다."
+
+#: includes/class-blokbay-tickets-events.php:331
+msgid "the shares of the partners add up to more than 100%."
+msgstr "파트너 분배율의 합계가 100%를 넘습니다."
+
+#: includes/class-blokbay-tickets-events.php:333
+msgid "at most 6 partners besides the organizer."
+msgstr "주최자 외에 파트너는 최대 6명입니다."
+
+#: includes/class-blokbay-tickets-events.php:335
+msgid "value not valid."
+msgstr "유효하지 않은 값입니다."
+
+#: includes/class-blokbay-tickets-events.php:348
+msgid "Crypto ticket split: the shares were not saved."
+msgstr "암호화폐 티켓 수익 분배: 분배율이 저장되지 않았습니다."
+
+#. translators: %d: partner number.
+#: includes/class-blokbay-tickets-events.php:351
+#, php-format
+msgid "Partner %d"
+msgstr "파트너 %d"
+
+#: includes/class-blokbay-tickets-events.php:353
+#: includes/class-blokbay-tickets-report.php:140
+msgid "Shares"
+msgstr "분배율"
+
+#: includes/class-blokbay-tickets-gateway.php:30
+msgid "Crypto tickets (Blokbay)"
+msgstr "암호화폐 티켓(Blokbay)"
+
+#: includes/class-blokbay-tickets-gateway.php:31
+msgid "Sell event tickets for crypto (USDT, USDC). At the moment of payment a public contract pays each share straight to the wallets of the organizer, the venue and the other partners. 1% per payment, no fixed costs, Blokbay never holds the money."
+msgstr "이벤트 티켓을 암호화폐(USDT, USDC)로 판매하세요. 결제 순간에 공개 컨트랙트가 각 몫을 주최자, 공연장, 다른 파트너의 지갑으로 바로 지급합니다. 결제당 1%, 고정 비용 없음, Blokbay는 돈을 보관하지 않습니다."
+
+#: includes/class-blokbay-tickets-gateway.php:52
+msgid "Enable"
+msgstr "활성화"
+
+#: includes/class-blokbay-tickets-gateway.php:54
+msgid "Enable crypto ticket payments with Blokbay"
+msgstr "Blokbay 암호화폐 티켓 결제 활성화"
+
+#: includes/class-blokbay-tickets-gateway.php:58
+msgid "Title"
+msgstr "제목"
+
+#: includes/class-blokbay-tickets-gateway.php:63
+msgid "Description"
+msgstr "설명"
+
+#: includes/class-blokbay-tickets-gateway.php:68
+msgid "Secret key"
+msgstr "비밀 키"
+
+#: includes/class-blokbay-tickets-gateway.php:70
+msgid "sk_live_... from your Blokbay account, Payments on your site."
+msgstr "sk_live_... Blokbay 계정의 \"내 사이트 결제\"에서 확인."
+
+#: includes/class-blokbay-tickets-gateway.php:73
+msgid "Public key"
+msgstr "공개 키"
+
+#: includes/class-blokbay-tickets-gateway.php:75
+msgid "pk_live_... (checked on every webhook)."
+msgstr "pk_live_... (웹훅마다 확인됨)."
+
+#: includes/class-blokbay-tickets-gateway.php:78
+msgid "Webhook signing secret"
+msgstr "웹훅 서명 비밀값"
+
+#. translators: %s: webhook address of this site, to paste in the Blokbay dashboard.
+#: includes/class-blokbay-tickets-gateway.php:81
+#, php-format
+msgid "whsec_... In Blokbay set the webhook URL to: %s"
+msgstr "whsec_... Blokbay에서 웹훅 URL을 다음으로 설정하세요: %s"
+
+#: includes/class-blokbay-tickets-gateway.php:84
+msgid "API address"
+msgstr "API 주소"
+
+#: includes/class-blokbay-tickets-gateway.php:87
+msgid "Leave as it is."
+msgstr "그대로 두세요."
+
+#: includes/class-blokbay-tickets-gateway.php:90
+msgid "Revenue split"
+msgstr "수익 분배"
+
+#: includes/class-blokbay-tickets-gateway.php:92
+msgid "Set the shares of each event in the \"Crypto ticket split\" tab of the ticket product, or in the box of the event (The Events Calendar, Tickera)."
+msgstr "각 이벤트의 분배율은 티켓 상품의 \"암호화폐 티켓 수익 분배\" 탭이나 이벤트 상자(The Events Calendar, Tickera)에서 설정하세요."
+
+#: includes/class-blokbay-tickets-gateway.php:95
+#: includes/class-blokbay-tickets-gateway.php:146
+#: includes/class-blokbay-tickets-report.php:109
+msgid "Main wallet"
+msgstr "메인 지갑"
+
+#: includes/class-blokbay-tickets-gateway.php:99
+msgid "Your EVM wallet (0x...), best the same one set in your Blokbay account. It receives the organizer share when an event has no organizer wallet, plus shipping, fees and products without shares."
+msgstr "EVM 지갑(0x...)으로, Blokbay 계정에 설정한 것과 같은 지갑을 권장합니다. 이벤트에 주최자 지갑이 없을 때 주최자 몫을 받으며, 배송비, 수수료, 분배율이 없는 상품 금액도 받습니다."
+
+#: includes/class-blokbay-tickets-gateway.php:102
+msgid "Name of the main wallet"
+msgstr "메인 지갑 이름"
+
+#: includes/class-blokbay-tickets-gateway.php:107
+msgid "When an order cannot be split automatically"
+msgstr "주문을 자동으로 분배할 수 없을 때"
+
+#: includes/class-blokbay-tickets-gateway.php:111
+msgid "Take the payment in full to the wallet of my Blokbay account and list the parts to pay in the order"
+msgstr "결제 금액 전액을 내 Blokbay 계정 지갑으로 받고 지급할 몫을 주문에 표시"
+
+#: includes/class-blokbay-tickets-gateway.php:112
+msgid "Do not offer this payment method for that order"
+msgstr "해당 주문에는 이 결제 수단을 표시하지 않음"
+
+#: includes/class-blokbay-tickets-gateway.php:114
+msgid "For example: split not active on the account yet, an order below 10 USD, a share below 1 USD, or more than 7 wallets in one cart."
+msgstr "예: 계정에서 분배가 아직 활성화되지 않음, 10 USD 미만 주문, 1 USD 미만의 몫, 한 장바구니에 7개를 넘는 지갑."
+
+#. translators: 1: store currency, 2: list of accepted currencies.
+#: includes/class-blokbay-tickets-gateway.php:382
+#, php-format
+msgid "Blokbay accepts prices in %2$s. This store works in %1$s, so the payment method stays hidden at checkout."
+msgstr "Blokbay는 %2$s 가격을 지원합니다. 이 스토어는 %1$s를 사용하므로 결제 단계에서 이 결제 수단이 표시되지 않습니다."
+
+#: includes/class-blokbay-tickets-gateway.php:386
+msgid "Connect your Blokbay account: until then the payment method stays hidden at checkout."
+msgstr "Blokbay 계정을 연결하세요. 그전까지는 결제 단계에서 이 결제 수단이 표시되지 않습니다."
+
+#: includes/class-blokbay-tickets-gateway.php:386
+msgid "Open your account with your email (no documents), add your wallet, create the keys in \"Payments on your site\", then paste the secret key, the public key and the webhook signing secret below."
+msgstr "이메일로 계정을 만들고(서류 불필요), 지갑을 추가한 다음 \"내 사이트 결제\"에서 키를 만들어 아래에 비밀 키, 공개 키, 웹훅 서명 비밀값을 붙여 넣으세요."
+
+#: includes/class-blokbay-tickets-gateway.php:386
+msgid "Connect your Blokbay account"
+msgstr "Blokbay 계정 연결"
+
+#: includes/class-blokbay-tickets-gateway.php:388
+msgid "Pricing: 1% per payment, no fixed costs. Every wallet receives its share minus the same 1%. Split payments are made in USDC or USDT on EVM networks; orders without partners can also be paid in the other coins enabled on your Blokbay account."
+msgstr "요금: 결제당 1%, 고정 비용 없음. 모든 지갑은 동일한 1%를 뺀 자기 몫을 받습니다. 분배 결제는 EVM 네트워크의 USDC 또는 USDT로 이루어지며, 파트너가 없는 주문은 Blokbay 계정에서 활성화된 다른 코인으로도 결제할 수 있습니다."
+
+#: includes/class-blokbay-tickets-gateway.php:437
+msgid "automatic split is not active on your Blokbay account yet"
+msgstr "Blokbay 계정에서 자동 분배가 아직 활성화되지 않았습니다"
+
+#: includes/class-blokbay-tickets-gateway.php:439
+msgid "the main wallet is not set in the payment settings"
+msgstr "결제 설정에 메인 지갑이 설정되지 않았습니다"
+
+#: includes/class-blokbay-tickets-gateway.php:441
+msgid "more than 7 wallets in one order"
+msgstr "한 주문에 7개를 넘는 지갑"
+
+#: includes/class-blokbay-tickets-gateway.php:443
+msgid "the order is below 10 USD (or the equivalent)"
+msgstr "주문 금액이 10 USD(또는 상당액) 미만입니다"
+
+#: includes/class-blokbay-tickets-gateway.php:446
+msgid "a share is below 1 USD (or the equivalent)"
+msgstr "몫이 1 USD(또는 상당액) 미만입니다"
+
+#: includes/class-blokbay-tickets-gateway.php:448
+msgid "the whole order goes to one wallet that is not the main wallet"
+msgstr "주문 전체가 메인 지갑이 아닌 하나의 지갑으로 갑니다"
+
+#: includes/class-blokbay-tickets-gateway.php:450
+msgid "a wallet is blocked by the issuer of the coin"
+msgstr "코인 발행사가 지갑을 차단했습니다"
+
+#: includes/class-blokbay-tickets-gateway.php:452
+msgid "the split was refused by Blokbay"
+msgstr "Blokbay가 분배를 거부했습니다"
+
+#: includes/class-blokbay-tickets-gateway.php:464
+msgid "Crypto payments are not available for orders in this currency."
+msgstr "이 통화의 주문에는 암호화폐 결제를 사용할 수 없습니다."
+
+#. translators: %s: order number.
+#: includes/class-blokbay-tickets-gateway.php:481
+#, php-format
+msgid "Tickets, order %s"
+msgstr "티켓, 주문 %s"
+
+#: includes/class-blokbay-tickets-gateway.php:502
+#: includes/class-blokbay-tickets-gateway.php:514
+msgid "The crypto payment could not be created for this order. Please try again or choose another method."
+msgstr "이 주문의 암호화폐 결제를 만들 수 없습니다. 다시 시도하거나 다른 방법을 선택하세요."
+
+#: includes/class-blokbay-tickets-gateway.php:508
+msgid "This order cannot be paid in crypto. Please choose another payment method."
+msgstr "이 주문은 암호화폐로 결제할 수 없습니다. 다른 결제 수단을 선택하세요."
+
+#: includes/class-blokbay-tickets-gateway.php:564
+msgid "Waiting for the crypto payment (Blokbay)."
+msgstr "암호화폐 결제 대기 중(Blokbay)."
+
+#. translators: 1: reason, 2: list of wallets and amounts.
+#: includes/class-blokbay-tickets-gateway.php:567
+#, php-format
+msgid "Blokbay Crypto Tickets: this order is not split automatically (%1$s). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2$s"
+msgstr "Blokbay Crypto Tickets: 이 주문은 자동으로 분배되지 않습니다(%1$s). 결제 금액 전액이 Blokbay 계정의 지갑으로 들어갑니다. 다음 몫은 직접 지급하세요: %2$s"
+
+#: includes/class-blokbay-tickets-gateway.php:784
+msgid "Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed."
+msgstr "Blokbay Crypto Tickets: 결제가 이 주문과 일치하지 않습니다(금액 또는 지갑). Blokbay 계정에서 확인하세요. 주문은 변경되지 않았습니다."
+
+#. translators: 1: coin, 2: network, 3: transaction hash, 4: list of wallets and amounts.
+#: includes/class-blokbay-tickets-gateway.php:794
+#, php-format
+msgid "Blokbay Crypto Tickets: paid in %1$s on %2$s, transaction %3$s. Shares paid to: %4$s"
+msgstr "Blokbay Crypto Tickets: %2$s에서 %1$s로 결제됨, 트랜잭션 %3$s. 몫 지급 대상: %4$s"
+
+#. translators: 1: coin, 2: network, 3: transaction hash.
+#: includes/class-blokbay-tickets-gateway.php:797
+#, php-format
+msgid "Blokbay Crypto Tickets: paid in %1$s on %2$s, transaction %3$s."
+msgstr "Blokbay Crypto Tickets: %2$s에서 %1$s로 결제됨, 트랜잭션 %3$s."
+
+#: includes/class-blokbay-tickets-gateway.php:803
+msgid "Blokbay Crypto Tickets: the crypto payment was not made in time."
+msgstr "Blokbay Crypto Tickets: 암호화폐 결제가 제시간에 이루어지지 않았습니다."
+
+#: includes/class-blokbay-tickets-gateway.php:886
+msgid "Blokbay Crypto Tickets: blockchain payments cannot be reversed by the plugin. Each wallet that received a share refunds its own part, as agreed with the buyer."
+msgstr "Blokbay Crypto Tickets: 블록체인 결제는 플러그인으로 취소할 수 없습니다. 몫을 받은 각 지갑이 구매자와 합의한 대로 자기 몫을 환불합니다."
+
+#: includes/class-blokbay-tickets-report.php:29
+msgid "Crypto tickets"
+msgstr "암호화폐 티켓"
+
+#: includes/class-blokbay-tickets-report.php:117
+msgid "Crypto tickets: revenue and shares per event"
+msgstr "암호화폐 티켓: 이벤트별 수익과 몫"
+
+#: includes/class-blokbay-tickets-report.php:119
+msgid "Period"
+msgstr "기간"
+
+#: includes/class-blokbay-tickets-report.php:121
+msgid "Last 30 days"
+msgstr "최근 30일"
+
+#: includes/class-blokbay-tickets-report.php:122
+msgid "Last 90 days"
+msgstr "최근 90일"
+
+#: includes/class-blokbay-tickets-report.php:123
+msgid "Last 12 months"
+msgstr "최근 12개월"
+
+#: includes/class-blokbay-tickets-report.php:124
+msgid "All"
+msgstr "전체"
+
+#: includes/class-blokbay-tickets-report.php:128
+msgid "Show"
+msgstr "보기"
+
+#: includes/class-blokbay-tickets-report.php:129
+msgid "Paid orders of the \"Crypto tickets\" payment method. Shares are net of the 1% fee. \"Paid on payment\" went straight to the wallet when the buyer paid; \"To pay yourself\" was received in full by the wallet of your Blokbay account because the order could not be split."
+msgstr "\"암호화폐 티켓\" 결제 수단으로 결제된 주문입니다. 몫은 1% 수수료를 뺀 금액입니다. \"결제 시 지급됨\"은 구매자가 결제할 때 지갑으로 바로 들어간 금액이고, \"직접 지급할 금액\"은 주문을 분배할 수 없어 Blokbay 계정의 지갑이 전액 받은 금액입니다."
+
+#. translators: %d: number of orders.
+#: includes/class-blokbay-tickets-report.php:132
+#, php-format
+msgid "Only the latest %d orders are counted: choose a shorter period."
+msgstr "최근 %d건의 주문만 집계됩니다. 더 짧은 기간을 선택하세요."
+
+#: includes/class-blokbay-tickets-report.php:135
+msgid "No paid ticket orders in this period yet."
+msgstr "이 기간에 결제된 티켓 주문이 아직 없습니다."
+
+#: includes/class-blokbay-tickets-report.php:140
+msgid "Event"
+msgstr "이벤트"
+
+#: includes/class-blokbay-tickets-report.php:140
+msgid "Tickets"
+msgstr "티켓"
+
+#: includes/class-blokbay-tickets-report.php:140
+msgid "Orders"
+msgstr "주문"
+
+#: includes/class-blokbay-tickets-report.php:140
+msgid "Revenue"
+msgstr "수익"
+
+#. translators: %s: amount with currency.
+#: includes/class-blokbay-tickets-report.php:148
+#, php-format
+msgid "%s paid on payment"
+msgstr "%s 결제 시 지급됨"
+
+#. translators: %s: amount with currency.
+#: includes/class-blokbay-tickets-report.php:152
+#, php-format
+msgid "%s to pay yourself"
+msgstr "%s 직접 지급할 금액"
