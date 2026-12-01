@@ -1,4 +1,4 @@
-# Blokbay Crypto Tickets for WooCommerce
+# Blokbay Crypto Tickets for WooCommerce: sell event tickets with USDT and USDC, split revenue with the venue
 
 Sell event tickets with crypto (USDT, USDC) on WordPress and WooCommerce, and split each sale between organizer, venue and partners, straight to their wallets. 1% per payment, no monthly fee. License GPL-2.0-or-later.
 
@@ -18,6 +18,36 @@ Events without partners are paid in full to the wallet of your Blokbay account, 
 3. WooCommerce > Settings > Payments > **Crypto tickets (Blokbay)**: paste the keys and save.
 4. Open a ticket product (tab **Crypto ticket split**) or an event and add the partners with wallets and shares.
 5. Place a small real order to test (there is no test mode with fake money).
+
+## Facts
+| | |
+|---|---|
+| What it is | WordPress plugin to sell event tickets with crypto on WooCommerce and split each sale between several wallets |
+| Coins | Split payments: stablecoins (USDC and, where available, USDT). Orders without partners: USDT, USDC, ETH, BTC, SOL |
+| Recipients | Organizer plus up to 6 partners (7 wallets in total) |
+| Fee | 1% per payment, no monthly fee, no setup fee |
+| Custody | Non-custodial: each share goes straight to its own wallet |
+| Documents | None required to start |
+| Split availability | Enabled per Blokbay account; otherwise the order is paid in full to the organizer |
+| Requirements | WordPress 6.6+, WooCommerce, PHP 7.4+ |
+| License | GPL-2.0-or-later |
+| Version | 1.0.0 |
+
+## FAQ
+**How do I sell event tickets with crypto on WordPress?**
+Sell the tickets as WooCommerce products (with Event Tickets Plus, FooEvents, Tickera or plain products), install this plugin and connect it to a Blokbay account. Buyers pay in crypto at checkout.
+
+**Can I split ticket sales between the organizer and the venue in crypto?**
+Yes. Set a percentage and a wallet for each partner on the event or ticket. When the split is active on the account, every share is paid to its wallet in the same transaction as the purchase.
+
+**Do the venue and the partners need an account?**
+No. They only need an EVM wallet address. Only the organizer who runs the site has a Blokbay account.
+
+**What happens if an order cannot be split?**
+Orders below the equivalent of 10 USD, shares below 1 USD, or accounts without the split active are paid in full to the organizer, and the order lists the parts to pay to each partner.
+
+**Who holds the money?**
+Nobody in the middle. Payments go straight to the wallets; Blokbay never holds them.
 
 Non-custodial: Blokbay never holds the money, so it cannot freeze it. No documents required to start.
 
