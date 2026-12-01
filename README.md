@@ -1,5 +1,8 @@
 # Blokbay Crypto Tickets for WooCommerce: sell event tickets with USDT and USDC, split revenue with the venue
 
+
+**Full guide, FAQ and setup in 16 languages: [Crypto event tickets for WooCommerce](https://blokbay.com/crypto-payment-gateway/crypto-event-tickets)**
+
 Sell event tickets with crypto (USDT, USDC) on WordPress and WooCommerce, and split each sale between organizer, venue and partners, straight to their wallets. 1% per payment, no monthly fee. License GPL-2.0-or-later.
 
 ## What it does
