@@ -15,8 +15,8 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: blokbay-crypto-tickets.php
-msgid "Blokbay Crypto Tickets for WooCommerce – Sell Event Tickets with USDT, USDC"
-msgstr "Blokbay Crypto Tickets für WooCommerce – Event-Tickets mit USDT, USDC verkaufen"
+msgid "Blokbay Crypto Tickets – Decentralized USDT & USDC Payments"
+msgstr "Blokbay Crypto Tickets – Decentralized USDT & USDC Payments"
 
 #. Plugin URI of the plugin
 #. Author URI of the plugin
@@ -26,8 +26,8 @@ msgstr "https://blokbay.com"
 
 #. Description of the plugin
 #: blokbay-crypto-tickets.php
-msgid "Sell event tickets with crypto (USDT, USDC) and split the revenue between the organizer, the venue and other partners at the moment of payment, straight to their wallets. Works with ticket products of Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce and any WooCommerce product. 1% per payment, no monthly fee."
-msgstr "Verkaufe Event-Tickets gegen Krypto (USDT, USDC) und teile die Einnahmen beim Bezahlen zwischen Veranstalter, Location und weiteren Partnern auf, direkt auf ihre Wallets. Funktioniert mit Tickets von Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce und mit jedem WooCommerce-Produkt. 1 % pro Zahlung, keine Monatsgebühr."
+msgid "Decentralized Crypto Payment Gateway. Sell event tickets with crypto (USDT, USDC) and split the revenue between the organizer, the venue and other partners at the moment of payment, straight to their wallets. Works with ticket products of Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce and any WooCommerce product. 1% per payment, no monthly fee."
+msgstr "Decentralized Crypto Payment Gateway. Verkaufe Event-Tickets gegen Krypto (USDT, USDC) und teile die Einnahmen beim Bezahlen zwischen Veranstalter, Location und weiteren Partnern auf, direkt auf ihre Wallets. Funktioniert mit Tickets von Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce und mit jedem WooCommerce-Produkt. 1 % pro Zahlung, keine Monatsgebühr."
 
 #. Author of the plugin
 #: blokbay-crypto-tickets.php

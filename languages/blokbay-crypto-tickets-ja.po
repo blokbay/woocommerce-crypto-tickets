@@ -15,8 +15,8 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: blokbay-crypto-tickets.php
-msgid "Blokbay Crypto Tickets for WooCommerce – Sell Event Tickets with USDT, USDC"
-msgstr "Blokbay Crypto Tickets for WooCommerce – USDT・USDC でイベントチケットを販売"
+msgid "Blokbay Crypto Tickets – Decentralized USDT & USDC Payments"
+msgstr "Blokbay Crypto Tickets – Decentralized USDT & USDC Payments"
 
 #. Plugin URI of the plugin
 #. Author URI of the plugin
@@ -26,8 +26,8 @@ msgstr "https://blokbay.com"
 
 #. Description of the plugin
 #: blokbay-crypto-tickets.php
-msgid "Sell event tickets with crypto (USDT, USDC) and split the revenue between the organizer, the venue and other partners at the moment of payment, straight to their wallets. Works with ticket products of Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce and any WooCommerce product. 1% per payment, no monthly fee."
-msgstr "イベントチケットを暗号資産（USDT、USDC）で販売し、支払いの瞬間に売上を主催者・会場・その他のパートナーの間で分け、それぞれのウォレットへ直接送ります。Event Tickets Plus、FooEvents、Tickera、Event Tickets Manager for WooCommerce のチケットや、あらゆる WooCommerce 商品で使えます。1 回の支払いにつき 1%、月額料金なし。"
+msgid "Decentralized Crypto Payment Gateway. Sell event tickets with crypto (USDT, USDC) and split the revenue between the organizer, the venue and other partners at the moment of payment, straight to their wallets. Works with ticket products of Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce and any WooCommerce product. 1% per payment, no monthly fee."
+msgstr "Decentralized Crypto Payment Gateway. イベントチケットを暗号資産（USDT、USDC）で販売し、支払いの瞬間に売上を主催者・会場・その他のパートナーの間で分け、それぞれのウォレットへ直接送ります。Event Tickets Plus、FooEvents、Tickera、Event Tickets Manager for WooCommerce のチケットや、あらゆる WooCommerce 商品で使えます。1 回の支払いにつき 1%、月額料金なし。"
 
 #. Author of the plugin
 #: blokbay-crypto-tickets.php

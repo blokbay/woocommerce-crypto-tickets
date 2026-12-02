@@ -16,7 +16,7 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: blokbay-crypto-tickets.php
-msgid "Blokbay Crypto Tickets for WooCommerce – Sell Event Tickets with USDT, USDC"
+msgid "Blokbay Crypto Tickets – Decentralized USDT & USDC Payments"
 msgstr ""
 
 #. Plugin URI of the plugin
@@ -27,7 +27,7 @@ msgstr ""
 
 #. Description of the plugin
 #: blokbay-crypto-tickets.php
-msgid "Sell event tickets with crypto (USDT, USDC) and split the revenue between the organizer, the venue and other partners at the moment of payment, straight to their wallets. Works with ticket products of Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce and any WooCommerce product. 1% per payment, no monthly fee."
+msgid "Decentralized Crypto Payment Gateway. Sell event tickets with crypto (USDT, USDC) and split the revenue between the organizer, the venue and other partners at the moment of payment, straight to their wallets. Works with ticket products of Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce and any WooCommerce product. 1% per payment, no monthly fee."
 msgstr ""
 
 #. Author of the plugin

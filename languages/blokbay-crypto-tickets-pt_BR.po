@@ -15,8 +15,8 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: blokbay-crypto-tickets.php
-msgid "Blokbay Crypto Tickets for WooCommerce – Sell Event Tickets with USDT, USDC"
-msgstr "Blokbay Crypto Tickets para WooCommerce – Venda ingressos de eventos com USDT, USDC"
+msgid "Blokbay Crypto Tickets – Decentralized USDT & USDC Payments"
+msgstr "Blokbay Crypto Tickets – Decentralized USDT & USDC Payments"
 
 #. Plugin URI of the plugin
 #. Author URI of the plugin
@@ -26,8 +26,8 @@ msgstr "https://blokbay.com"
 
 #. Description of the plugin
 #: blokbay-crypto-tickets.php
-msgid "Sell event tickets with crypto (USDT, USDC) and split the revenue between the organizer, the venue and other partners at the moment of payment, straight to their wallets. Works with ticket products of Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce and any WooCommerce product. 1% per payment, no monthly fee."
-msgstr "Venda ingressos de eventos com cripto (USDT, USDC) e divida a receita entre o organizador, o local e outros parceiros no momento do pagamento, direto nas carteiras deles. Funciona com os ingressos do Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce e com qualquer produto do WooCommerce. 1% por pagamento, sem mensalidade."
+msgid "Decentralized Crypto Payment Gateway. Sell event tickets with crypto (USDT, USDC) and split the revenue between the organizer, the venue and other partners at the moment of payment, straight to their wallets. Works with ticket products of Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce and any WooCommerce product. 1% per payment, no monthly fee."
+msgstr "Decentralized Crypto Payment Gateway. Venda ingressos de eventos com cripto (USDT, USDC) e divida a receita entre o organizador, o local e outros parceiros no momento do pagamento, direto nas carteiras deles. Funciona com os ingressos do Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce e com qualquer produto do WooCommerce. 1% por pagamento, sem mensalidade."
 
 #. Author of the plugin
 #: blokbay-crypto-tickets.php

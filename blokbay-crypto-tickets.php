@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name:          Blokbay Crypto Tickets for WooCommerce – Sell Event Tickets with USDT, USDC
+ * Plugin Name:          Blokbay Crypto Tickets – Decentralized USDT & USDC Payments
  * Plugin URI:           https://blokbay.com
- * Description:          Sell event tickets with crypto (USDT, USDC) and split the revenue between the organizer, the venue and other partners at the moment of payment, straight to their wallets. Works with ticket products of Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce and any WooCommerce product. 1% per payment, no monthly fee.
+ * Description:          Decentralized Crypto Payment Gateway. Sell event tickets with crypto (USDT, USDC) and split the revenue between the organizer, the venue and other partners at the moment of payment, straight to their wallets. Works with ticket products of Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce and any WooCommerce product. 1% per payment, no monthly fee.
  * Version:              1.1.0
  * Requires at least:    6.6
  * Requires PHP:         7.4
