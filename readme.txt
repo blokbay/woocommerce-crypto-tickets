@@ -90,7 +90,7 @@ No data is sent to any other service, and the plugin does not collect usage stat
 3. In WooCommerce > Settings > Payments > Crypto tickets (Blokbay): paste the keys, set the main wallet (best the same EVM wallet as in your Blokbay account) and enable the method.
 4. In the Blokbay dashboard set the webhook URL shown under the "Webhook signing secret" field and press "Send a test event".
 5. Open a ticket product (tab "Crypto ticket split") or an event of The Events Calendar or Tickera (box "Crypto ticket split") and add the partners with their wallets and shares.
-6. Place a small real order. There is no test mode with fake money.
+6. Test it: in the Blokbay dashboard, under Payments on your site, turn on Test mode, order a ticket without partners and press "Simulate payment" on the payment page: no money moves. While test mode is on, real orders can also be marked as paid without any payment, so turn it off before real sales. Test mode does not cover orders split between several wallets: those are always real payments. To try the split itself, make a small real order.
 
 == Frequently Asked Questions ==
 
@@ -141,6 +141,16 @@ Yes. The two plugins are independent and can be active together with the same Bl
 = Where do I get support? =
 
 Use the support forum of this plugin or write to mail@blokbay.com.
+
+= Is there a test mode? =
+
+Yes. In the Blokbay dashboard (https://blokbay.com/dashboard/gateway, "Payments on your site") turn on Test mode. It is off by default and turns off on its own after 24 hours. While it is on, the payments your site creates are test payments: the payment page says TEST, shows no address or QR code and has a "Simulate payment" button, which sends your site the usual payment.paid webhook with "test": true. No money moves and no fee is charged.
+
+Warning: while test mode is on, real orders on your site can also be marked as paid without any payment. Turn it off before you go back to real sales.
+
+Test mode does not cover orders split between several wallets: those are always real payments. To try the split itself, make a small real order.
+
+A real payment of 1 USD with USDC on Polygon or Base also stays available, for a few cents of network fee.
 
 == Screenshots ==
 
