@@ -1,5 +1,7 @@
 # Blokbay Crypto Tickets for WooCommerce: sell event tickets with USDT and USDC, split revenue with the venue
 
+> **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
+
 
 **Full guide, FAQ and setup in 16 languages: [Crypto event tickets for WooCommerce](https://blokbay.com/crypto-payment-gateway/crypto-event-tickets)**
 
