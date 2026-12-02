@@ -1,0 +1,11 @@
+{
+  "name": "blokbay/woocommerce-crypto-tickets",
+  "description": "Sell event tickets with crypto on WooCommerce and split each sale between organizer, venue and partners. 1% fee.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "homepage": "https://blokbay.com/crypto-payment-gateway/crypto-event-tickets",
+  "keywords": ["crypto", "woocommerce", "wordpress", "usdt", "usdc", "crypto payments", "event tickets", "split payments"],
+  "authors": [{"name": "Blokbay", "email": "mail@blokbay.com", "homepage": "https://blokbay.com"}],
+  "support": {"email": "mail@blokbay.com", "docs": "https://blokbay.com/crypto-payment-gateway/crypto-event-tickets"},
+  "require": {"php": ">=7.4", "composer/installers": "^1.0 || ^2.0"}
+}
