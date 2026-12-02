@@ -36,7 +36,7 @@ Events without partners are paid in full to the wallet of your Blokbay account, 
 | Split availability | Enabled per Blokbay account; otherwise the order is paid in full to the organizer |
 | Requirements | WordPress 6.6+, WooCommerce, PHP 7.4+ |
 | License | GPL-2.0-or-later |
-| Version | 1.0.0 |
+| Version | 1.1.0 |
 
 ## FAQ
 **How do I sell event tickets with crypto on WordPress?**

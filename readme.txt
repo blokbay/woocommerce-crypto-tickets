@@ -5,7 +5,7 @@ Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -151,10 +151,20 @@ Use the support forum of this plugin or write to mail@blokbay.com.
 
 == Changelog ==
 
+= 1.1.0 =
+* Connect with Blokbay in one click: a button in the settings signs you in to Blokbay, lets you confirm your wallet address and brings you back with the API keys and the webhook set up. Nothing to copy.
+* Start with just a wallet: enter a wallet address and an email in the settings and press Activate; payments go straight to that wallet.
+* New "Status" panel in the settings: connection, wallet, signed test event from Blokbay and last payment, with a link to fix what is missing.
+* Help box for store owners who do not have a wallet yet.
+* Saved keys keep working: sites already set up need no action.
+
 = 1.0.0 =
 * First release: revenue split per event or ticket (organizer and up to 6 partners), summary per event, classic checkout and checkout block, HPOS, signed webhooks, status check on the order received page, translations in 15 languages.
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+One-click setup with "Connect with Blokbay", a wallet-only start and a status panel. Saved keys keep working.
 
 = 1.0.0 =
 First release.

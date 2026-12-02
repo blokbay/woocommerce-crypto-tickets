@@ -382,7 +382,9 @@ class Blokbay_Tickets_Gateway extends WC_Payment_Gateway {
 			echo '<div class="notice notice-warning inline"><p>' . esc_html( sprintf( __( 'Blokbay accepts prices in %2$s. This store works in %1$s, so the payment method stays hidden at checkout.', 'blokbay-crypto-tickets' ), $currency, implode( ', ', array_keys( Blokbay_Tickets_API::CURRENCIES ) ) ) ) . '</p></div>';
 		}
 		Blokbay_Tickets_Events::state_notice();
-		if ( '' === (string) $this->get_option( 'secret_key' ) ) {
+		$top = Blokbay_Tickets_Connect::settings_top( $this->api() );
+		echo $top; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- HTML built and escaped piece by piece in Blokbay_Tickets_Connect (it contains form fields, which wp_kses_post would remove).
+		if ( '' === (string) $this->get_option( 'secret_key' ) && false === strpos( $top, 'blokbay-connect-box' ) ) {
 			echo '<div class="notice notice-info inline"><p><strong>' . esc_html__( 'Connect your Blokbay account: until then the payment method stays hidden at checkout.', 'blokbay-crypto-tickets' ) . '</strong></p><p>' . esc_html__( 'Open your account with your email (no documents), add your wallet, create the keys in "Payments on your site", then paste the secret key, the public key and the webhook signing secret below.', 'blokbay-crypto-tickets' ) . '</p><p><a class="button button-primary" href="' . esc_url( 'https://blokbay.com/dashboard/gateway' ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Connect your Blokbay account', 'blokbay-crypto-tickets' ) . '</a></p></div>';
 		}
 		echo '<p>' . esc_html__( 'Pricing: 1% per payment, no fixed costs. Every wallet receives its share minus the same 1%. Split payments are made in USDC or USDT on EVM networks; orders without partners can also be paid in the other coins enabled on your Blokbay account.', 'blokbay-crypto-tickets' ) . '</p>';
@@ -733,6 +735,7 @@ class Blokbay_Tickets_Gateway extends WC_Payment_Gateway {
 		if ( $pk && ! hash_equals( $pk, $ev['account'] ) ) {
 			return array( 400, 'other account' );
 		}
+		Blokbay_Tickets_Connect::webhook_seen();
 		if ( 'ping' === $ev['type'] ) {
 			return array( 200, 'pong' );
 		}

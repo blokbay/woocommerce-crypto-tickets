@@ -16,6 +16,10 @@ function blokbay_tickets_uninstall_site() {
 	delete_option( 'woocommerce_blokbay_tickets_settings' );
 	delete_option( 'blokbay_tickets_split_state' );
 	delete_transient( 'blokbay_tickets_split_off' );
+	delete_option( 'blokbay_tickets_connected' );
+	delete_option( 'blokbay_tickets_webhook_ok' );
+	delete_option( 'blokbay_tickets_coins' );
+	delete_transient( 'blokbay_tickets_connect_status' );
 	delete_post_meta_by_key( '_blokbay_tickets_split' );
 }
 

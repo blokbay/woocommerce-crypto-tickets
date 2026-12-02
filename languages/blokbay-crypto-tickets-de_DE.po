@@ -1,17 +1,16 @@
-# Copyright (C) 2026 Blokbay
-# This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
 "Project-Id-Version: Blokbay Crypto Tickets for WooCommerce 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blokbay-crypto-tickets\n"
 "Last-Translator: Blokbay <mail@blokbay.com>\n"
 "Language-Team: Deutsch\n"
-"Language: de_DE\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-02T05:08:39+00:00\n"
 "PO-Revision-Date: 2026-12-01 12:00+0000\n"
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: blokbay-crypto-tickets\n"
 
 #. Plugin Name of the plugin
@@ -35,41 +34,41 @@ msgstr "Verkaufe Event-Tickets gegen Krypto (USDT, USDC) und teile die Einnahmen
 msgid "Blokbay"
 msgstr "Blokbay"
 
-#: blokbay-crypto-tickets.php:112
+#: blokbay-crypto-tickets.php:126
 #: includes/class-blokbay-tickets-events.php:117
 #: includes/class-blokbay-tickets-events.php:149
 msgid "Crypto ticket split"
 msgstr "Krypto-Ticketaufteilung"
 
-#: blokbay-crypto-tickets.php:128
+#: blokbay-crypto-tickets.php:142
 msgid "Split at the moment of payment:"
 msgstr "Beim Bezahlen aufgeteilt:"
 
 #. translators: %s: reason.
-#: blokbay-crypto-tickets.php:131
+#: blokbay-crypto-tickets.php:145
 #, php-format
 msgid "Not split automatically (%s): the payment went in full to the wallet of your Blokbay account. Pay these parts yourself:"
 msgstr "Nicht automatisch aufgeteilt (%s): Die Zahlung ging vollständig an die Wallet deines Blokbay-Kontos. Zahle diese Anteile selbst aus:"
 
-#: blokbay-crypto-tickets.php:133
+#: blokbay-crypto-tickets.php:147
 msgid "Paid in full to the wallet of your Blokbay account (no partners for these tickets)."
 msgstr "Vollständig an die Wallet deines Blokbay-Kontos bezahlt (keine Partner für diese Tickets)."
 
-#: blokbay-crypto-tickets.php:138
-#: includes/class-blokbay-tickets-gateway.php:821
+#: blokbay-crypto-tickets.php:152
+#: includes/class-blokbay-tickets-gateway.php:824
 msgid "the rest, minus the 1% fee"
 msgstr "der Rest, abzüglich der Gebühr von 1 %"
 
-#: blokbay-crypto-tickets.php:139
+#: blokbay-crypto-tickets.php:153
 #: includes/class-blokbay-tickets-events.php:192
 msgid "Recipient"
 msgstr "Empfänger"
 
-#: blokbay-crypto-tickets.php:153
+#: blokbay-crypto-tickets.php:167
 msgid "Settings"
 msgstr "Einstellungen"
 
-#: blokbay-crypto-tickets.php:154
+#: blokbay-crypto-tickets.php:168
 msgid "Summary"
 msgstr "Übersicht"
 
@@ -290,104 +289,104 @@ msgstr "Zum Beispiel: Aufteilung auf dem Konto noch nicht aktiv, eine Bestellung
 msgid "Blokbay accepts prices in %2$s. This store works in %1$s, so the payment method stays hidden at checkout."
 msgstr "Blokbay akzeptiert Preise in %2$s. Dieser Shop arbeitet in %1$s, daher bleibt die Zahlungsart an der Kasse ausgeblendet."
 
-#: includes/class-blokbay-tickets-gateway.php:386
+#: includes/class-blokbay-tickets-gateway.php:388
 msgid "Connect your Blokbay account: until then the payment method stays hidden at checkout."
 msgstr "Verbinde dein Blokbay-Konto: Bis dahin bleibt die Zahlungsart an der Kasse ausgeblendet."
 
-#: includes/class-blokbay-tickets-gateway.php:386
+#: includes/class-blokbay-tickets-gateway.php:388
 msgid "Open your account with your email (no documents), add your wallet, create the keys in \"Payments on your site\", then paste the secret key, the public key and the webhook signing secret below."
 msgstr "Eröffne dein Konto mit deiner E-Mail (keine Dokumente), füge deine Wallet hinzu, erstelle die Schlüssel unter „Zahlungen auf deiner Website“ und füge dann unten den geheimen Schlüssel, den öffentlichen Schlüssel und das Signaturgeheimnis des Webhooks ein."
 
-#: includes/class-blokbay-tickets-gateway.php:386
+#: includes/class-blokbay-tickets-gateway.php:388
 msgid "Connect your Blokbay account"
 msgstr "Blokbay-Konto verbinden"
 
-#: includes/class-blokbay-tickets-gateway.php:388
+#: includes/class-blokbay-tickets-gateway.php:390
 msgid "Pricing: 1% per payment, no fixed costs. Every wallet receives its share minus the same 1%. Split payments are made in USDC or USDT on EVM networks; orders without partners can also be paid in the other coins enabled on your Blokbay account."
 msgstr "Preise: 1 % pro Zahlung, keine Fixkosten. Jede Wallet erhält ihren Anteil abzüglich derselben 1 %. Aufgeteilte Zahlungen erfolgen in USDC oder USDT in EVM-Netzwerken; Bestellungen ohne Partner können auch mit den anderen auf deinem Blokbay-Konto aktiven Coins bezahlt werden."
 
-#: includes/class-blokbay-tickets-gateway.php:437
+#: includes/class-blokbay-tickets-gateway.php:439
 msgid "automatic split is not active on your Blokbay account yet"
 msgstr "die automatische Aufteilung ist auf deinem Blokbay-Konto noch nicht aktiv"
 
-#: includes/class-blokbay-tickets-gateway.php:439
+#: includes/class-blokbay-tickets-gateway.php:441
 msgid "the main wallet is not set in the payment settings"
 msgstr "die Haupt-Wallet ist in den Zahlungseinstellungen nicht festgelegt"
 
-#: includes/class-blokbay-tickets-gateway.php:441
+#: includes/class-blokbay-tickets-gateway.php:443
 msgid "more than 7 wallets in one order"
 msgstr "mehr als 7 Wallets in einer Bestellung"
 
-#: includes/class-blokbay-tickets-gateway.php:443
+#: includes/class-blokbay-tickets-gateway.php:445
 msgid "the order is below 10 USD (or the equivalent)"
 msgstr "die Bestellung liegt unter 10 USD (oder dem Gegenwert)"
 
-#: includes/class-blokbay-tickets-gateway.php:446
+#: includes/class-blokbay-tickets-gateway.php:448
 msgid "a share is below 1 USD (or the equivalent)"
 msgstr "ein Anteil liegt unter 1 USD (oder dem Gegenwert)"
 
-#: includes/class-blokbay-tickets-gateway.php:448
+#: includes/class-blokbay-tickets-gateway.php:450
 msgid "the whole order goes to one wallet that is not the main wallet"
 msgstr "die ganze Bestellung geht an eine einzige Wallet, die nicht die Haupt-Wallet ist"
 
-#: includes/class-blokbay-tickets-gateway.php:450
+#: includes/class-blokbay-tickets-gateway.php:452
 msgid "a wallet is blocked by the issuer of the coin"
 msgstr "eine Wallet ist vom Herausgeber des Coins gesperrt"
 
-#: includes/class-blokbay-tickets-gateway.php:452
+#: includes/class-blokbay-tickets-gateway.php:454
 msgid "the split was refused by Blokbay"
 msgstr "die Aufteilung wurde von Blokbay abgelehnt"
 
-#: includes/class-blokbay-tickets-gateway.php:464
+#: includes/class-blokbay-tickets-gateway.php:466
 msgid "Crypto payments are not available for orders in this currency."
 msgstr "Krypto-Zahlungen sind für Bestellungen in dieser Währung nicht verfügbar."
 
 #. translators: %s: order number.
-#: includes/class-blokbay-tickets-gateway.php:481
+#: includes/class-blokbay-tickets-gateway.php:483
 #, php-format
 msgid "Tickets, order %s"
 msgstr "Tickets, Bestellung %s"
 
-#: includes/class-blokbay-tickets-gateway.php:502
-#: includes/class-blokbay-tickets-gateway.php:514
+#: includes/class-blokbay-tickets-gateway.php:504
+#: includes/class-blokbay-tickets-gateway.php:516
 msgid "The crypto payment could not be created for this order. Please try again or choose another method."
 msgstr "Die Krypto-Zahlung konnte für diese Bestellung nicht erstellt werden. Bitte versuche es erneut oder wähle eine andere Zahlungsart."
 
-#: includes/class-blokbay-tickets-gateway.php:508
+#: includes/class-blokbay-tickets-gateway.php:510
 msgid "This order cannot be paid in crypto. Please choose another payment method."
 msgstr "Diese Bestellung kann nicht mit Krypto bezahlt werden. Bitte wähle eine andere Zahlungsart."
 
-#: includes/class-blokbay-tickets-gateway.php:564
+#: includes/class-blokbay-tickets-gateway.php:566
 msgid "Waiting for the crypto payment (Blokbay)."
 msgstr "Warten auf die Krypto-Zahlung (Blokbay)."
 
 #. translators: 1: reason, 2: list of wallets and amounts.
-#: includes/class-blokbay-tickets-gateway.php:567
+#: includes/class-blokbay-tickets-gateway.php:569
 #, php-format
 msgid "Blokbay Crypto Tickets: this order is not split automatically (%1$s). The payment goes in full to the wallet of your Blokbay account; pay these parts yourself: %2$s"
 msgstr "Blokbay Crypto Tickets: Diese Bestellung wird nicht automatisch aufgeteilt (%1$s). Die Zahlung geht vollständig an die Wallet deines Blokbay-Kontos; zahle diese Anteile selbst aus: %2$s"
 
-#: includes/class-blokbay-tickets-gateway.php:784
+#: includes/class-blokbay-tickets-gateway.php:787
 msgid "Blokbay Crypto Tickets: the payment does not match this order (amount or wallets). Check it in your Blokbay account; the order was not changed."
 msgstr "Blokbay Crypto Tickets: Die Zahlung passt nicht zu dieser Bestellung (Betrag oder Wallets). Prüfe sie in deinem Blokbay-Konto; die Bestellung wurde nicht geändert."
 
 #. translators: 1: coin, 2: network, 3: transaction hash, 4: list of wallets and amounts.
-#: includes/class-blokbay-tickets-gateway.php:794
+#: includes/class-blokbay-tickets-gateway.php:797
 #, php-format
 msgid "Blokbay Crypto Tickets: paid in %1$s on %2$s, transaction %3$s. Shares paid to: %4$s"
 msgstr "Blokbay Crypto Tickets: bezahlt in %1$s auf %2$s, Transaktion %3$s. Anteile ausgezahlt an: %4$s"
 
 #. translators: 1: coin, 2: network, 3: transaction hash.
-#: includes/class-blokbay-tickets-gateway.php:797
+#: includes/class-blokbay-tickets-gateway.php:800
 #, php-format
 msgid "Blokbay Crypto Tickets: paid in %1$s on %2$s, transaction %3$s."
 msgstr "Blokbay Crypto Tickets: bezahlt in %1$s auf %2$s, Transaktion %3$s."
 
-#: includes/class-blokbay-tickets-gateway.php:803
+#: includes/class-blokbay-tickets-gateway.php:806
 msgid "Blokbay Crypto Tickets: the crypto payment was not made in time."
 msgstr "Blokbay Crypto Tickets: Die Krypto-Zahlung wurde nicht rechtzeitig geleistet."
 
-#: includes/class-blokbay-tickets-gateway.php:886
+#: includes/class-blokbay-tickets-gateway.php:889
 msgid "Blokbay Crypto Tickets: blockchain payments cannot be reversed by the plugin. Each wallet that received a share refunds its own part, as agreed with the buyer."
 msgstr "Blokbay Crypto Tickets: Blockchain-Zahlungen können vom Plugin nicht rückgängig gemacht werden. Jede Wallet, die einen Anteil erhalten hat, erstattet ihren eigenen Teil, wie mit dem Käufer vereinbart."
 
@@ -464,3 +463,201 @@ msgstr "%s beim Bezahlen ausgezahlt"
 #, php-format
 msgid "%s to pay yourself"
 msgstr "%s selbst auszuzahlen"
+
+#: includes/class-blokbay-tickets-connect.php:176
+msgid "Sorry, you are not allowed to do that."
+msgstr "Du bist leider nicht berechtigt, das zu tun."
+
+#: includes/class-blokbay-tickets-connect.php:430
+msgid "OK:"
+msgstr "OK:"
+
+#: includes/class-blokbay-tickets-connect.php:430
+msgid "To do:"
+msgstr "Zu erledigen:"
+
+#: includes/class-blokbay-tickets-connect.php:454
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "Blokbay akzeptiert den gespeicherten geheimen Schlüssel nicht (er wurde ersetzt oder falsch eingegeben): Zahlungen können nicht erstellt werden."
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-tickets-connect.php:454
+#: includes/class-blokbay-tickets-connect.php:482
+#: includes/class-blokbay-tickets-connect.php:485
+#: includes/class-blokbay-tickets-connect.php:569
+msgid "Connect again"
+msgstr "Erneut verbinden"
+
+#: includes/class-blokbay-tickets-connect.php:456
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "Blokbay ist gerade nicht erreichbar, daher kann der Status nicht angezeigt werden. Lade diese Seite in einer Minute neu."
+
+#: includes/class-blokbay-tickets-connect.php:460
+msgid "Connected: the API keys are valid."
+msgstr "Verbunden: Die API-Schlüssel sind gültig."
+
+#. translators: %s: list of coins, for example "USDT, USDC, ETH".
+#: includes/class-blokbay-tickets-connect.php:471
+#, php-format
+msgid "Wallet set: your customers can pay with %s."
+msgstr "Wallet eingerichtet: Deine Kunden können mit %s bezahlen."
+
+#: includes/class-blokbay-tickets-connect.php:473
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "Noch keine Wallet-Adresse: Kunden können erst bezahlen, wenn du die Adresse hinzufügst, an die du bezahlt werden möchtest."
+
+#: includes/class-blokbay-tickets-connect.php:473
+msgid "Add your wallet"
+msgstr "Wallet hinzufügen"
+
+#: includes/class-blokbay-tickets-connect.php:482
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "Zahlungsbenachrichtigungen sind nicht eingerichtet: Blokbay kennt die Adresse dieser Website nicht, daher werden Zahlungen erst bestätigt, wenn der Kunde zurückkehrt."
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-tickets-connect.php:485
+#, php-format
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "Zahlungsbenachrichtigungen gehen an eine andere Website (%s), nicht an diese."
+
+#. translators: %s: date and time.
+#: includes/class-blokbay-tickets-connect.php:488
+#, php-format
+msgid "Payment notifications work: last event received on %s."
+msgstr "Zahlungsbenachrichtigungen funktionieren: letztes Ereignis empfangen am %s."
+
+#: includes/class-blokbay-tickets-connect.php:490
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "Bisher ist keine Zahlungsbenachrichtigung auf dieser Website angekommen. Sende ein Testereignis aus deinem Blokbay-Dashboard und lade diese Seite neu."
+
+#: includes/class-blokbay-tickets-connect.php:490
+msgid "Send a test event"
+msgstr "Testereignis senden"
+
+#. translators: 1: amount, 2: currency, 3: date and time.
+#: includes/class-blokbay-tickets-connect.php:498
+#, php-format
+msgid "Last payment received: %1$s %2$s on %3$s."
+msgstr "Letzte Zahlung erhalten: %1$s %2$s am %3$s."
+
+#: includes/class-blokbay-tickets-connect.php:500
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "Noch keine Zahlung erhalten. Mache eine echte Testzahlung über 1 USD und sieh zu, wie sie in deiner Wallet ankommt."
+
+#: includes/class-blokbay-tickets-connect.php:513
+msgid "Status"
+msgstr "Status"
+
+#: includes/class-blokbay-tickets-connect.php:515
+msgid "Make a 1 USD test payment"
+msgstr "Testzahlung über 1 USD machen"
+
+#: includes/class-blokbay-tickets-connect.php:528
+msgid "Your site is connected to Blokbay: the keys and the payment notifications are set up."
+msgstr "Deine Website ist mit Blokbay verbunden: Schlüssel und Zahlungsbenachrichtigungen sind eingerichtet."
+
+#: includes/class-blokbay-tickets-connect.php:529
+msgid "Crypto payments are active and go straight to your wallet. We created your Blokbay account: check your inbox to open your dashboard."
+msgstr "Krypto-Zahlungen sind aktiv und gehen direkt an deine Wallet. Wir haben dein Blokbay-Konto erstellt: Sieh in dein Postfach, um dein Dashboard zu öffnen."
+
+#: includes/class-blokbay-tickets-connect.php:530
+msgid "The connection was cancelled. Nothing was changed."
+msgstr "Die Verbindung wurde abgebrochen. Es wurde nichts geändert."
+
+#: includes/class-blokbay-tickets-connect.php:531
+msgid "The connection could not be verified (it expired or was started in another browser). Click the button again."
+msgstr "Die Verbindung konnte nicht bestätigt werden (sie ist abgelaufen oder wurde in einem anderen Browser gestartet). Klicke erneut auf die Schaltfläche."
+
+#: includes/class-blokbay-tickets-connect.php:532
+msgid "Blokbay could not complete the connection. Try again in a minute, or paste your API keys in the advanced settings."
+msgstr "Blokbay konnte die Verbindung nicht abschließen. Versuche es in einer Minute erneut oder füge deine API-Schlüssel in den erweiterten Einstellungen ein."
+
+#: includes/class-blokbay-tickets-connect.php:533
+msgid "This email already has a Blokbay account. Use \"Connect with Blokbay\" to connect this site to it."
+msgstr "Diese E-Mail-Adresse hat bereits ein Blokbay-Konto. Nutze „Connect with Blokbay“, um diese Website damit zu verbinden."
+
+#: includes/class-blokbay-tickets-connect.php:534
+msgid "Too many activations from here right now. Use \"Connect with Blokbay\" instead, or try again later."
+msgstr "Gerade zu viele Aktivierungen von hier. Nutze stattdessen „Connect with Blokbay“ oder versuche es später erneut."
+
+#: includes/class-blokbay-tickets-connect.php:535
+msgid "The wallet address is not valid: paste an EVM address (0x followed by 40 characters)."
+msgstr "Die Wallet-Adresse ist ungültig: Füge eine EVM-Adresse ein (0x gefolgt von 40 Zeichen)."
+
+#: includes/class-blokbay-tickets-connect.php:536
+msgid "Enter a valid email address."
+msgstr "Gib eine gültige E-Mail-Adresse ein."
+
+#: includes/class-blokbay-tickets-connect.php:537
+msgid "One-click activation needs a public https address for this site. Paste your API keys in the advanced settings instead."
+msgstr "Die Aktivierung mit einem Klick braucht eine öffentliche https-Adresse für diese Website. Füge stattdessen deine API-Schlüssel in den erweiterten Einstellungen ein."
+
+#: includes/class-blokbay-tickets-connect.php:559
+msgid "Connect with Blokbay"
+msgstr "Connect with Blokbay"
+
+#: includes/class-blokbay-tickets-connect.php:563
+msgid "Connected to Blokbay"
+msgstr "Mit Blokbay verbunden"
+
+#. translators: %s: email address of the Blokbay account.
+#: includes/class-blokbay-tickets-connect.php:566
+#, php-format
+msgid "Blokbay account: %s"
+msgstr "Blokbay-Konto: %s"
+
+#: includes/class-blokbay-tickets-connect.php:568
+msgid "Open the Blokbay dashboard"
+msgstr "Blokbay-Dashboard öffnen"
+
+#: includes/class-blokbay-tickets-connect.php:572
+msgid "Connect with Blokbay in one click"
+msgstr "Mit einem Klick mit Blokbay verbinden"
+
+#: includes/class-blokbay-tickets-connect.php:573
+msgid "Sign in to Blokbay (or create your account), confirm the wallet where you want to be paid and come back here: the keys and the payment notifications are set up for you. Nothing to copy."
+msgstr "Melde dich bei Blokbay an (oder erstelle dein Konto), bestätige die Wallet, an die du bezahlt werden möchtest, und komm hierher zurück: Schlüssel und Zahlungsbenachrichtigungen werden für dich eingerichtet. Nichts zu kopieren."
+
+#: includes/class-blokbay-tickets-connect.php:577
+msgid "Or start with just a wallet"
+msgstr "Oder starte nur mit einer Wallet"
+
+#: includes/class-blokbay-tickets-connect.php:578
+msgid "Enter the wallet address where you want to be paid and your email. Payments work right away and go straight to that wallet; we create your Blokbay account and email you the link to your dashboard."
+msgstr "Gib die Wallet-Adresse, an die du bezahlt werden möchtest, und deine E-Mail-Adresse ein. Zahlungen funktionieren sofort und gehen direkt an diese Wallet; wir erstellen dein Blokbay-Konto und senden dir den Link zu deinem Dashboard per E-Mail."
+
+#: includes/class-blokbay-tickets-connect.php:579
+msgid "Wallet address (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+msgstr "Wallet-Adresse (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+
+#: includes/class-blokbay-tickets-connect.php:581
+msgid "Email"
+msgstr "E-Mail"
+
+#: includes/class-blokbay-tickets-connect.php:583
+msgid "Activate"
+msgstr "Aktivieren"
+
+#: includes/class-blokbay-tickets-connect.php:584
+msgid "Only the public address: Blokbay never asks for private keys or recovery phrases. Already have a Blokbay account? Use \"Connect with Blokbay\"."
+msgstr "Nur die öffentliche Adresse: Blokbay fragt nie nach privaten Schlüsseln oder Wiederherstellungsphrasen. Du hast schon ein Blokbay-Konto? Nutze „Connect with Blokbay“."
+
+#: includes/class-blokbay-tickets-connect.php:585
+msgid "No wallet yet? Create one in 2 minutes."
+msgstr "Noch keine Wallet? Erstelle eine in 2 Minuten."
+
+#: includes/class-blokbay-tickets-connect.php:585
+msgid "Do not use the deposit address of an exchange: use a wallet whose keys you hold."
+msgstr "Verwende nicht die Einzahlungsadresse einer Börse: Nutze eine Wallet, deren Schlüssel du selbst hältst."
+
+#: includes/class-blokbay-tickets-connect.php:585
+msgid "Which wallet to choose"
+msgstr "Welche Wallet wählen"
+
+#: includes/class-blokbay-tickets-connect.php:662
+msgid "Advanced settings: API keys (for developers)"
+msgstr "Erweiterte Einstellungen: API-Schlüssel (für Entwickler)"
+
+#: includes/class-blokbay-tickets-connect.php:671
+msgid "These fields are filled in automatically when you connect. Paste keys by hand only if you manage them yourself."
+msgstr "Diese Felder werden beim Verbinden automatisch ausgefüllt. Füge Schlüssel nur von Hand ein, wenn du sie selbst verwaltest."

@@ -3,7 +3,7 @@
  * Plugin Name:          Blokbay Crypto Tickets for WooCommerce – Sell Event Tickets with USDT, USDC
  * Plugin URI:           https://blokbay.com
  * Description:          Sell event tickets with crypto (USDT, USDC) and split the revenue between the organizer, the venue and other partners at the moment of payment, straight to their wallets. Works with ticket products of Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce and any WooCommerce product. 1% per payment, no monthly fee.
- * Version:              1.0.0
+ * Version:              1.1.0
  * Requires at least:    6.6
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -21,7 +21,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BLOKBAY_TICKETS_VERSION', '1.0.0' );
+define( 'BLOKBAY_TICKETS_VERSION', '1.1.0' );
 define( 'BLOKBAY_TICKETS_FILE', __FILE__ );
 
 /**
@@ -54,7 +54,21 @@ function blokbay_tickets_init() {
 	require_once __DIR__ . '/includes/class-blokbay-tickets-wallet.php';
 	require_once __DIR__ . '/includes/class-blokbay-tickets-shares.php';
 	require_once __DIR__ . '/includes/class-blokbay-tickets-events.php';
+	require_once __DIR__ . '/includes/class-blokbay-tickets-connect.php';
 	require_once __DIR__ . '/includes/class-blokbay-tickets-gateway.php';
+	Blokbay_Tickets_Connect::init(
+		array(
+			'capability'   => 'manage_woocommerce',
+			'settings_url' => admin_url( 'admin.php?page=wc-settings&tab=checkout&section=blokbay_tickets' ),
+			'webhook_url'  => Blokbay_Tickets_Gateway::webhook_url(),
+			'get'          => static function () {
+				return Blokbay_Tickets_Connect::wc_get( 'woocommerce_blokbay_tickets_settings' );
+			},
+			'save'         => static function ( array $keys ) {
+				Blokbay_Tickets_Connect::wc_save( 'woocommerce_blokbay_tickets_settings', $keys );
+			},
+		)
+	);
 	add_filter( 'woocommerce_payment_gateways', 'blokbay_tickets_add_gateway' );
 	if ( is_admin() ) {
 		require_once __DIR__ . '/includes/class-blokbay-tickets-report.php';
