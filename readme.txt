@@ -5,7 +5,7 @@ Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -69,10 +69,14 @@ You remain the seller: the organizer and the partners are responsible for their 
 
 == External services ==
 
-This plugin connects to the Blokbay payments service (https://blokbay.com), which is needed to create and confirm crypto payments. Nothing is sent until a buyer chooses this payment method at checkout.
+This plugin connects to the Blokbay payments service (https://blokbay.com), which is needed to create and confirm crypto payments. Nothing is sent until a buyer chooses this payment method at checkout, or until an administrator presses one of the buttons of the settings page described below.
 
 What is sent and when:
 
+* Opening the plugin settings page sends nothing. In the admin area the plugin contacts Blokbay only when an administrator presses one of the buttons below.
+* "Connect with Blokbay" (button in the settings): the plugin first asks `https://blokbay.com/api/v1/connect/status` whether the one-click connection is available (no site or user data is sent; the answer is cached for up to 6 hours). The browser is then sent to `https://blokbay.com/connect` with the address of the site, the address to come back to, the webhook address of the site, the platform name ("wp-tickets"), the language of the administrator, a random state and a code challenge. After the administrator confirms on blokbay.com, the plugin sends the one-time code and its code verifier to `https://blokbay.com/api/v1/connect/token` and receives the API keys of the account, which it saves in the plugin settings.
+* "Start with just a wallet" (Activate button): the plugin sends to `https://blokbay.com/api/v1/connect/express` the address of the site, its webhook address, the platform name, the language, and the email and wallet address typed in the form. Blokbay creates an account for that email and answers with the API keys.
+* "Check connection" (button in the Status panel of the settings; it also runs once right after a successful "Connect with Blokbay" or "Activate"): the plugin asks `https://blokbay.com/api/v1/connect/status` (no data is sent) and `https://blokbay.com/api/v1/account` with your secret key. Blokbay answers with yes/no flags (wallet set, webhook set and its host name), the coins the account can receive and the amount and date of the last payment received. No customer data is sent. The answer is kept for one day to show the panel.
 * When the buyer places an order with this method, the plugin sends to `https://blokbay.com/api/v1/payments`, with your secret key: the order total in the store currency, the currency, the order number, a description ("Tickets, order 123"), the billing email of the buyer, the address of the order received page and the address of the cancel page (both contain the order key), and an `Idempotency-Key` header built from the order id, the order key and the amount. When the order is split, it also sends the wallet address, the name you typed and the amount of each share. The buyer is then redirected to the Blokbay payment page.
 * When the buyer returns to the order received page and the order is not yet paid, the plugin asks `https://blokbay.com/api/v1/payments/<payment id>` for the payment status (no buyer data is sent).
 * Blokbay sends signed webhook requests to your site (`https://your-site/?wc-api=blokbay_tickets`) when a payment is paid or expires. The plugin only reads them.
@@ -161,6 +165,11 @@ A real payment of 1 USD with USDC on Polygon or Base also stays available, for a
 
 == Changelog ==
 
+= 1.1.1 =
+* Privacy: opening the settings page no longer contacts Blokbay. The connection check runs only when you press "Check connection" (new button in the Status panel), "Connect with Blokbay" or "Activate".
+* Translations are no longer bundled in the plugin: WordPress loads them from translate.wordpress.org. The .pot file stays in /languages.
+* The "External services" section of this readme lists every request to blokbay.com, with what is sent and when.
+
 = 1.1.0 =
 * Connect with Blokbay in one click: a button in the settings signs you in to Blokbay, lets you confirm your wallet address and brings you back with the API keys and the webhook set up. Nothing to copy.
 * Start with just a wallet: enter a wallet address and an email in the settings and press Activate; payments go straight to that wallet.
@@ -172,6 +181,9 @@ A real payment of 1 USD with USDC on Polygon or Base also stays available, for a
 * First release: revenue split per event or ticket (organizer and up to 6 partners), summary per event, classic checkout and checkout block, HPOS, signed webhooks, status check on the order received page, translations in 15 languages.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+The settings page makes no request to Blokbay until you press a button. Translations now come from translate.wordpress.org.
 
 = 1.1.0 =
 One-click setup with "Connect with Blokbay", a wallet-only start and a status panel. Saved keys keep working.

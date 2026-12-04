@@ -20,6 +20,7 @@ function blokbay_tickets_uninstall_site() {
 	delete_option( 'blokbay_tickets_webhook_ok' );
 	delete_option( 'blokbay_tickets_coins' );
 	delete_transient( 'blokbay_tickets_connect_status' );
+	delete_transient( 'blokbay_tickets_account' );
 	delete_post_meta_by_key( '_blokbay_tickets_split' );
 }
 
