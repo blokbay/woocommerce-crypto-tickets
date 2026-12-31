@@ -3,7 +3,7 @@
  * Plugin Name:          Blokbay Crypto Tickets – Decentralized USDT & USDC Payments
  * Plugin URI:           https://blokbay.com
  * Description:          Decentralized Crypto Payment Gateway. Sell event tickets with crypto (USDT, USDC) and split the revenue between the organizer, the venue and other partners at the moment of payment, straight to their wallets. Works with ticket products of Event Tickets Plus, FooEvents, Tickera, Event Tickets Manager for WooCommerce and any WooCommerce product. 1% per payment, no monthly fee.
- * Version:              1.1.1
+ * Version:              1.2.0
  * Requires at least:    6.6
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -14,14 +14,14 @@
  * Text Domain:          blokbay-crypto-tickets
  * Domain Path:          /languages
  * WC requires at least: 9.0
- * WC tested up to:      11.3
+ * WC tested up to:      11.4
  *
  * @package Blokbay_Tickets
  */
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BLOKBAY_TICKETS_VERSION', '1.1.1' );
+define( 'BLOKBAY_TICKETS_VERSION', '1.2.0' );
 define( 'BLOKBAY_TICKETS_FILE', __FILE__ );
 
 /**
@@ -62,7 +62,10 @@ function blokbay_tickets_init() {
 		)
 	);
 	add_filter( 'woocommerce_payment_gateways', 'blokbay_tickets_add_gateway' );
+	require_once __DIR__ . '/includes/class-blokbay-tickets-chat.php';
+	Blokbay_Tickets_Chat::init( __FILE__, BLOKBAY_TICKETS_VERSION );
 	if ( is_admin() ) {
+		add_action( 'woocommerce_settings_checkout', 'blokbay_tickets_chat_row', 20 );
 		require_once __DIR__ . '/includes/class-blokbay-tickets-report.php';
 		Blokbay_Tickets_Events::init();
 		Blokbay_Tickets_Report::init();
@@ -70,6 +73,18 @@ function blokbay_tickets_init() {
 	}
 }
 add_action( 'plugins_loaded', 'blokbay_tickets_init' );
+
+/**
+ * One line under the settings of the plugin, with the link to the settings of the optional chat button.
+ */
+function blokbay_tickets_chat_row() {
+	// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- read-only check of the current screen.
+	$section = isset( $_GET['section'] ) ? sanitize_key( wp_unslash( $_GET['section'] ) ) : '';
+	if ( 'blokbay_tickets' !== $section || ! current_user_can( Blokbay_Tickets_Chat::CAPABILITY ) ) {
+		return;
+	}
+	echo '<p id="blokbay-chat-row"><strong>' . esc_html__( 'Chat button', 'blokbay-crypto-tickets' ) . ':</strong> ' . esc_html__( 'Give your customers a private way to write to you. It is optional and off until you turn it on.', 'blokbay-crypto-tickets' ) . ' <a href="' . esc_url( Blokbay_Tickets_Chat::settings_url() ) . '">' . esc_html__( 'Set up the chat button', 'blokbay-crypto-tickets' ) . '</a></p>';
+}
 
 /**
  * Adds the gateway to the WooCommerce list.

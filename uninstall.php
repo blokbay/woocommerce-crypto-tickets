@@ -39,3 +39,6 @@ if ( is_multisite() ) {
 } else {
 	blokbay_tickets_uninstall_site();
 }
+
+require_once __DIR__ . '/includes/class-blokbay-tickets-chat.php';
+Blokbay_Tickets_Chat::uninstall( WP_UNINSTALL_PLUGIN );
